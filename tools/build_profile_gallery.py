@@ -1,8 +1,9 @@
 """Generate silent, attributed, looped GIF excerpts from specifically reviewed Commons sources."""
-import concurrent.futures, hashlib, json, os, pathlib, subprocess, tempfile, urllib.parse, urllib.request
+import argparse, concurrent.futures, hashlib, json, os, pathlib, subprocess, tempfile, urllib.parse, urllib.request
 
 root=pathlib.Path(__file__).resolve().parents[1]
 sources=json.loads((root/'media/gallery-sources.json').read_text())
+parser=argparse.ArgumentParser(); parser.add_argument('--only',nargs='+'); parser.add_argument('--optimize',action='store_true'); opts=parser.parse_args()
 output=root/'media/gallery'
 output.mkdir(parents=True,exist_ok=True)
 user_agent='FlowCutDocumentationGallery/1.0 (https://github.com/soulcassielx/FlowCut; public licensed media excerpts)'
@@ -34,15 +35,36 @@ def render(s):
         call(*prefix,'-vf',filters+',palettegen=max_colors=160:stats_mode=diff','-frames:v','1',str(palette))
         call(*prefix[:-5],'-i',str(palette),*prefix[-5:],'-filter_complex',f'[0:v]{filters}[v];[v][1:v]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle','-loop','0',str(gif))
         if not gif.is_file() or gif.stat().st_size<10000: raise ValueError('Invalid gif '+s['id'])
-        for n,offset in enumerate([0.8,3.8,6.8]):
-            call('ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-ss',str(offset),'-i',str(gif),'-vf','scale=360:208:flags=lanczos','-frames:v','1',str(output/f'{s["id"]}-{n}.jpg'))
-        call('ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-ss','3.8','-i',str(gif),'-frames:v','1',str(output/(s['id']+'.png')))
         result=dict(s,source_page=page,media_url=media_url,gif_bytes=gif.stat().st_size,gif_sha256=hashlib.sha256(gif.read_bytes()).hexdigest())
         print(f'{s["id"]}: {result["gif_bytes"]:,} bytes',flush=True)
         return result
 
+selected=[s for s in sources if not opts.only or s['id'] in opts.only]
+previous={}
+if opts.only:
+    previous={s['id']:s for s in json.loads((output/'manifest.json').read_text())}
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-    results=list(pool.map(render,sources))
+    previous.update({s['id']:s for s in pool.map(render,selected)})
+results=[previous[s['id']] for s in sources]
+
+for s in results:
+    gif=output/(s['id']+'.gif')
+    if opts.optimize and gif.stat().st_size>2500000:
+        optimized=output/(s['id']+'.optimized.gif')
+        call('gifsicle','-O3','--lossy=45',str(gif),'-o',str(optimized))
+        if optimized.stat().st_size<gif.stat().st_size: optimized.replace(gif)
+        else: optimized.unlink()
+        if gif.stat().st_size>4500000:
+            call('gifsicle','-O3','--lossy=65','--resize-width','640',str(gif),'-o',str(optimized))
+            if optimized.stat().st_size<gif.stat().st_size: optimized.replace(gif)
+            else: optimized.unlink()
+    s['gif_bytes']=gif.stat().st_size
+    s['gif_sha256']=hashlib.sha256(gif.read_bytes()).hexdigest()
+    for n,offset in enumerate([0.8,3.8,6.8]):
+        call('ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-ss',str(offset),'-i',str(gif),'-vf','scale=360:208:flags=lanczos','-frames:v','1',str(output/f'{s["id"]}-{n}.jpg'))
+    call('ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-ss','3.8','-i',str(gif),'-frames:v','1',str(output/(s['id']+'.png')))
+    print('Final:',s['id'],f'{s["gif_bytes"]:,} bytes',flush=True)
+
 # Contact sheet for review: 3 frames from every GIF, rows follow sources.json.
 from PIL import Image,ImageDraw
 sheet=Image.new('RGB',(1080,len(results)*240),(19,20,24))
