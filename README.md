@@ -12,7 +12,8 @@
   <a href="#nine-independent-profiles">Profiles</a> ·
   <a href="#daily-workflow">Workflow</a> ·
   <a href="#verification--limitations">Verification</a> ·
-  <a href="release/FlowCut_Editing_Engine.zip">Engine ZIP</a>
+  <a href="https://github.com/soulcassielx/FlowCut/releases/tag/v0.5.7">Release v0.5.7</a> ·
+  <a href="https://github.com/soulcassielx/FlowCut/releases/download/v0.5.7/FlowCut_Editing_Engine.zip">Download ZIP</a>
 </p>
 
 <table>
@@ -44,7 +45,7 @@ FlowCut coordinates existing upstream animation and rendering tools rather than 
 
 ### 1. Get the verified distribution
 
-Download [FlowCut_Editing_Engine.zip](release/FlowCut_Editing_Engine.zip) (the exact audited engine archive). The browsable source is also under [FlowCut/](FlowCut/). To check the archive in Windows PowerShell:
+Download [FlowCut_Editing_Engine.zip](https://github.com/soulcassielx/FlowCut/releases/download/v0.5.7/FlowCut_Editing_Engine.zip) from the [published v0.5.7 release](https://github.com/soulcassielx/FlowCut/releases/tag/v0.5.7) (the exact audited engine archive). The browsable source is also under [FlowCut/](FlowCut/). To check the archive in Windows PowerShell:
 
 ```powershell
 Get-FileHash .\FlowCut_Editing_Engine.zip -Algorithm SHA256
