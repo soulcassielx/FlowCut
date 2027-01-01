@@ -22,13 +22,13 @@ One profile per video. Select the style that suits your content; FlowCut asks th
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="media/profiles/github-clean-product.gif" width="100%" alt="Illustrative GitHub profile preview">
+<img src="media/gallery/github-clean-product.gif" width="100%" alt="Actual Inkscape product feature demonstration">
 <h3>GitHub Clean Product</h3>
 <code>github-clean-product</code><br>
 30-second reels showcasing useful free tools, real demos and keyword-to-DM CTAs.
 </td>
 <td width="50%" valign="top">
-<img src="media/profiles/how-things-work.gif" width="100%" alt="Illustrative explainer profile preview">
+<img src="media/gallery/how-things-work.gif" width="100%" alt="Animated mechanism in The Rube Goldberg Idea Machine">
 <h3>How Things Work</h3>
 <code>how-things-work</code><br>
 Explain everyday mechanisms with visual cause, effect and a satisfying reveal.
@@ -36,13 +36,13 @@ Explain everyday mechanisms with visual cause, effect and a satisfying reveal.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="media/profiles/documentary.gif" width="100%" alt="Illustrative documentary profile preview">
+<img src="media/gallery/documentary.gif" width="100%" alt="Edited footage from the documentary WEB">
 <h3>Investigative Documentary</h3>
 <code>documentary</code><br>
 Evidence, interviews, archive footage and deliberate editorial rhythm.
 </td>
 <td width="50%" valign="top">
-<img src="media/profiles/business.gif" width="100%" alt="Illustrative business profile preview">
+<img src="media/gallery/business.gif" width="100%" alt="Animated data comparison with a bar chart">
 <h3>Business Editorial</h3>
 <code>business</code><br>
 Case studies, comparisons, data-led stories and clean information graphics.
@@ -50,13 +50,13 @@ Case studies, comparisons, data-led stories and clean information graphics.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="media/profiles/tech.gif" width="100%" alt="Illustrative tech profile preview">
+<img src="media/gallery/tech.gif" width="100%" alt="Kdenlive software feature demonstration">
 <h3>Technology &amp; Product</h3>
 <code>tech</code><br>
 Show product interfaces, feature demos and technical concepts clearly.
 </td>
 <td width="50%" valign="top">
-<img src="media/profiles/education.gif" width="100%" alt="Illustrative educational profile preview">
+<img src="media/gallery/education.gif" width="100%" alt="NASA scientific visualization excerpt">
 <h3>Educational &amp; Science</h3>
 <code>education</code><br>
 Diagrams, clear explanations and carefully timed scientific visuals.
@@ -64,13 +64,13 @@ Diagrams, clear explanations and carefully timed scientific visuals.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="media/profiles/cinematic.gif" width="100%" alt="Illustrative cinematic profile preview">
+<img src="media/gallery/cinematic.gif" width="100%" alt="Cinematic excerpt from Blender's open movie Spring">
 <h3>Cinematic &amp; Speculative</h3>
 <code>cinematic</code><br>
 Atmospheric storytelling, visual depth and dramatic camera language.
 </td>
 <td width="50%" valign="top">
-<img src="media/profiles/minimal.gif" width="100%" alt="Illustrative minimal profile preview">
+<img src="media/gallery/minimal.gif" width="100%" alt="Kinetic typography editing example">
 <h3>Minimal Editorial</h3>
 <code>minimal</code><br>
 Focused typography, intentional negative space and restrained motion.
@@ -78,7 +78,7 @@ Focused typography, intentional negative space and restrained motion.
 </tr>
 <tr>
 <td colspan="2" align="center">
-<img src="media/profiles/short-form.gif" width="720" alt="Illustrative short-form profile preview">
+<img src="media/gallery/short-form.gif" width="720" alt="Rapidly changing animated typography excerpt">
 <h3>Fast Short-Form</h3>
 <code>short-form</code><br>
 Fast hooks, purposeful cuts and clear, concise takeaways.
@@ -87,7 +87,7 @@ Fast hooks, purposeful cuts and clear, concise takeaways.
 </table>
 <!-- GALLERY_END -->
 
-The current GIFs are original illustrative motion studies. The external-video preview gallery is being prepared separately. [Full profile catalogue](FlowCut/docs/FLOWCUT_PROFILES.md).
+These GIFs are silent excerpts from real, externally published videos and motion studies, selected as **style references**, not output rendered by FlowCut. [Sources, creator credits and individual licenses](media/gallery/CREDITS.md) · [Full profile catalogue](FlowCut/docs/FLOWCUT_PROFILES.md).
 
 ## Quick start
 
@@ -167,6 +167,6 @@ After the one-time setup, open your workspace, add the inputs for the next video
 
 [Profile catalogue](FlowCut/docs/FLOWCUT_PROFILES.md) · [Animation blueprint](FlowCut/docs/FLOWCUT_ANIMATION_BLUEPRINT.md) · [Resource manager](FlowCut/docs/RESOURCE_MANAGER.md) · [Drive configuration](FlowCut/config/google-drive.json)
 
-FlowCut coordinates existing tools including HyperFrames, GSAP, Grill Me and selected upstream resources. Third-party source notices and licenses remain in their respective files. No blanket project-code license is asserted.
+FlowCut coordinates existing tools including HyperFrames, GSAP, Grill Me and selected upstream resources. Third-party source notices and licenses remain in their respective files. The gallery media is separately attributed in [media/gallery/CREDITS.md](media/gallery/CREDITS.md). No blanket project-code license is asserted.
 
 [Release notes](release/RELEASE_NOTES.md) · [Maintainer guide](docs/PUBLISHING.md)
