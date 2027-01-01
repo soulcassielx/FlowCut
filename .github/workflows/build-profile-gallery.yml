@@ -23,10 +23,10 @@ jobs:
       - name: Prepare media tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg gifsicle
           python -m pip install Pillow
       - name: Download licensed clips and render silent excerpts
-        run: python tools/build_profile_gallery.py
+        run: python tools/build_profile_gallery.py --only business tech --optimize
       - name: Commit gallery for visual review
         run: |
           set -euo pipefail

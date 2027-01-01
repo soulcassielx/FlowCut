@@ -1,11 +1,101 @@
 [
-  {"id":"github-clean-product","title":"3D Edges in Inkscape demonstration","filename":"3D Edges in Inkscape demonstration.webm","author":"AquitaneHungerForce","license":"CC BY 4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","start":42,"duration":8,"reason":"A real free vector-graphics application feature demonstration."},
-  {"id":"how-things-work","title":"The Rube Goldberg Idea Machine","filename":"The Rube Goldberg Idea Machine.webm","author":"Carmen Angelillo / Imagine Anything Collective","license":"CC BY 3.0","license_url":"https://creativecommons.org/licenses/by/3.0/","start":10,"duration":8,"reason":"An animated chain reaction, visual mechanism and cause-and-effect storytelling."},
-  {"id":"documentary","title":"WEB Clip","filename":"WEB Clip.webm","author":"Michael Kleiman","license":"CC BY-SA 3.0","license_url":"https://creativecommons.org/licenses/by-sa/3.0/","start":38,"duration":8,"reason":"An excerpt from an edited documentary film."},
-  {"id":"business","title":"Country count per continent","filename":"Country count per continent.webm","author":"ACorrêa (WMB)","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","start":16,"duration":8,"reason":"Real animated data comparisons relevant to an editorial data-led visual style."},
-  {"id":"tech","title":"Kdenlive2","filename":"Kdenlive2.webm","author":"Vic-linux","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","start":8,"duration":8,"reason":"A real open-source video-editing application interface and feature demonstration."},
-  {"id":"education","title":"SIGGRAPH Daily 2015","filename":"SIGGRAPH Daily 2015.webm","author":"NASA Scientific Visualization Studio","license":"Public domain (US government work)","license_url":"https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA","start":26,"duration":8,"reason":"An edited narrated scientific visualization about mapping Greenland."},
-  {"id":"cinematic","title":"Spring","filename":"Spring - Blender Open Movie.webm","author":"Blender Foundation | cloud.blender.org/spring","license":"CC BY 4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","start":46,"duration":8,"reason":"A professionally edited open movie with cinematic lighting and camera motion."},
-  {"id":"minimal","title":"Cautiva 2 tipografia kinetica","filename":"Cautiva 2 tipografia kinetica.webm","author":"Raul Fernando C. Goñi","license":"CC BY 3.0","license_url":"https://creativecommons.org/licenses/by/3.0/","start":0.4,"duration":8,"reason":"A short typographic motion-design study."},
-  {"id":"short-form","title":"36 Days of Animated - Type","filename":"36 Days of Animated - Type.webm","author":"Raag Raisinghani","license":"CC BY 3.0","license_url":"https://creativecommons.org/licenses/by/3.0/","start":24,"duration":8,"reason":"An edited animation reel with changing letters, shapes and rapid visual beats."}
+  {
+    "id": "github-clean-product",
+    "title": "3D Edges in Inkscape demonstration",
+    "filename": "3D Edges in Inkscape demonstration.webm",
+    "author": "AquitaneHungerForce",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "start": 42,
+    "duration": 8,
+    "reason": "A real free vector-graphics application feature demonstration."
+  },
+  {
+    "id": "how-things-work",
+    "title": "The Rube Goldberg Idea Machine",
+    "filename": "The Rube Goldberg Idea Machine.webm",
+    "author": "Carmen Angelillo / Imagine Anything Collective",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "start": 10,
+    "duration": 8,
+    "reason": "An animated chain reaction, visual mechanism and cause-and-effect storytelling."
+  },
+  {
+    "id": "documentary",
+    "title": "WEB Clip",
+    "filename": "WEB Clip.webm",
+    "author": "Michael Kleiman",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "start": 38,
+    "duration": 8,
+    "reason": "An excerpt from an edited documentary film."
+  },
+  {
+    "id": "business",
+    "title": "Country count per continent",
+    "filename": "Country count per continent.webm",
+    "author": "ACorrêa (WMB)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "start": 42,
+    "duration": 8,
+    "reason": "Real animated data comparisons relevant to an editorial data-led visual style."
+  },
+  {
+    "id": "tech",
+    "title": "Kdenlive2",
+    "filename": "Kdenlive2.webm",
+    "author": "Vic-linux",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "start": 30,
+    "duration": 8,
+    "reason": "A real open-source video-editing application interface and feature demonstration."
+  },
+  {
+    "id": "education",
+    "title": "SIGGRAPH Daily 2015",
+    "filename": "SIGGRAPH Daily 2015.webm",
+    "author": "NASA Scientific Visualization Studio",
+    "license": "Public domain (US government work)",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "start": 26,
+    "duration": 8,
+    "reason": "An edited narrated scientific visualization about mapping Greenland."
+  },
+  {
+    "id": "cinematic",
+    "title": "Spring",
+    "filename": "Spring - Blender Open Movie.webm",
+    "author": "Blender Foundation | cloud.blender.org/spring",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "start": 46,
+    "duration": 8,
+    "reason": "A professionally edited open movie with cinematic lighting and camera motion."
+  },
+  {
+    "id": "minimal",
+    "title": "Cautiva 2 tipografia kinetica",
+    "filename": "Cautiva 2 tipografia kinetica.webm",
+    "author": "Raul Fernando C. Goñi",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "start": 0.4,
+    "duration": 8,
+    "reason": "A short typographic motion-design study."
+  },
+  {
+    "id": "short-form",
+    "title": "36 Days of Animated - Type",
+    "filename": "36 Days of Animated - Type.webm",
+    "author": "Raag Raisinghani",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "start": 24,
+    "duration": 8,
+    "reason": "An edited animation reel with changing letters, shapes and rapid visual beats."
+  }
 ]
