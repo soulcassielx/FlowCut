@@ -26,8 +26,8 @@
     "reason": "An animated chain reaction, visual mechanism and cause-and-effect storytelling.",
     "source_page": "https://commons.wikimedia.org/wiki/File:The_Rube_Goldberg_Idea_Machine.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/The_Rube_Goldberg_Idea_Machine.webm",
-    "gif_bytes": 8570428,
-    "gif_sha256": "fe7cb6f4f6caae3c14081e6073469d5ff2575e151dafa35c54e61312db92a81c"
+    "gif_bytes": 6156915,
+    "gif_sha256": "c8822975c7ccb4c70bdf6df13b6d7262567398048a93239a8e93478d1feac013"
   },
   {
     "id": "documentary",
@@ -41,8 +41,8 @@
     "reason": "An excerpt from an edited documentary film.",
     "source_page": "https://commons.wikimedia.org/wiki/File:WEB_Clip.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/WEB_Clip.webm",
-    "gif_bytes": 9599362,
-    "gif_sha256": "6fdb0e68d6dca58156b3712e3d92066acb2e86bea444f1080c5387d4477acf63"
+    "gif_bytes": 6552596,
+    "gif_sha256": "5110b6f29a46bb0504f9b5b63458f8971e18607ecca0709b519c28c442071184"
   },
   {
     "id": "business",
@@ -51,13 +51,13 @@
     "author": "ACorrêa (WMB)",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "start": 16,
+    "start": 42,
     "duration": 8,
     "reason": "Real animated data comparisons relevant to an editorial data-led visual style.",
     "source_page": "https://commons.wikimedia.org/wiki/File:Country_count_per_continent.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Country_count_per_continent.webm",
-    "gif_bytes": 711951,
-    "gif_sha256": "1f6713a80f282b0b1c1bb5f4b27fbab9f744e60c193730640d0d2e2e8db6b51c"
+    "gif_bytes": 755109,
+    "gif_sha256": "b63c968242d554ff97ada51af8921f14f4746e624847a397671ff381edc0e24d"
   },
   {
     "id": "tech",
@@ -66,13 +66,13 @@
     "author": "Vic-linux",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "start": 8,
+    "start": 30,
     "duration": 8,
     "reason": "A real open-source video-editing application interface and feature demonstration.",
     "source_page": "https://commons.wikimedia.org/wiki/File:Kdenlive2.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Kdenlive2.webm",
-    "gif_bytes": 440983,
-    "gif_sha256": "262d3553a11879eb3b841947ed425bcafe18b1b0a44c68a8b336bb25e4beaf05"
+    "gif_bytes": 838083,
+    "gif_sha256": "2674c047bbcd255427844a9e548bf7a9833cae3989b8dee90f7dd3d374a83b84"
   },
   {
     "id": "education",
@@ -86,8 +86,8 @@
     "reason": "An edited narrated scientific visualization about mapping Greenland.",
     "source_page": "https://commons.wikimedia.org/wiki/File:SIGGRAPH_Daily_2015.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/SIGGRAPH_Daily_2015.webm",
-    "gif_bytes": 2706256,
-    "gif_sha256": "b0322dd940d8a9efa16babf0d9b6f34404d7cb86b2f3354b1fbb457f4617ceb1"
+    "gif_bytes": 2308299,
+    "gif_sha256": "87a3b80f8d6d58d1c7d10a50365b3e3ef98e950ef5495eaed8c828ddcd6773c6"
   },
   {
     "id": "cinematic",
@@ -101,8 +101,8 @@
     "reason": "A professionally edited open movie with cinematic lighting and camera motion.",
     "source_page": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm",
-    "gif_bytes": 9026003,
-    "gif_sha256": "e20d53018b9adec36392796a109f6b095877bc3610d42fc8ab3e1ee08e5e9c5d"
+    "gif_bytes": 6054300,
+    "gif_sha256": "1573afe53295b2e0c4aea14881f4adeffd91d9d169cfe38df224dca84650ef9c"
   },
   {
     "id": "minimal",
@@ -116,8 +116,8 @@
     "reason": "A short typographic motion-design study.",
     "source_page": "https://commons.wikimedia.org/wiki/File:Cautiva_2_tipografia_kinetica.webm",
     "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cautiva_2_tipografia_kinetica.webm",
-    "gif_bytes": 3287990,
-    "gif_sha256": "c7c70ec68b429ca23b3ae6ac88137f90da1e5fd07530f85c3edac8bc41a1c133"
+    "gif_bytes": 2824928,
+    "gif_sha256": "3b218a72eebd3966b82a8298b80c971fd836f1bc33bb409b451df462f79a628a"
   },
   {
     "id": "short-form",
