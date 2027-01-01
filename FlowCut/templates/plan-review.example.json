@@ -1,0 +1,22 @@
+{
+  "timeline_sha256": "REPLACE",
+  "direction_sha256": "REPLACE",
+  "asset_plan_sha256": "REPLACE",
+  "verdict": "fail",
+  "reviewers": [
+    {
+      "agent_run_id": "REPLACE",
+      "fresh_context": true,
+      "focus": "direction",
+      "verdict": "fail"
+    },
+    {
+      "agent_run_id": "REPLACE",
+      "fresh_context": true,
+      "focus": "timeline",
+      "verdict": "fail"
+    }
+  ],
+  "findings": [],
+  "match_context_sha256": "REPLACE_WITH_CURRENT_MATCH_CONTEXT_SHA256"
+}

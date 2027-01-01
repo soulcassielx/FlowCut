@@ -1,0 +1,455 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "icon-lucide-static",
+      "kind": "icon",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/lucide-static/-/lucide-static-1.97.0.tgz",
+      "integrity": "sha512-7wm+LtQyc8zgtUk8aLjsEizjAj1wEwOjz1wPXkyJulrKFEcWXuvub2DvKUCyAvXqKhMCb/FEA9XST538kpDM7A==",
+      "version": "1.97.0",
+      "license": "ISC",
+      "package": "lucide-static"
+    },
+    {
+      "id": "icon-heroicons",
+      "kind": "icon",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/heroicons/-/heroicons-2.2.0.tgz",
+      "integrity": "sha512-yOwvztmNiBWqR946t+JdgZmyzEmnRMC2nxvHFC90bF1SUttwB6yJKYeme1JeEcBfobdOs827nCyiWBS2z/brog==",
+      "version": "2.2.0",
+      "license": "MIT",
+      "package": "heroicons"
+    },
+    {
+      "id": "icon-tabler-icons",
+      "kind": "icon",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@tabler/icons/-/icons-3.64.0.tgz",
+      "integrity": "sha512-m+HyW4yDcWhYY1nwFvSvgwx4rjKiGmPKLXsjfW3+WqMNfmOVybBRRwamQ7f6V1Da4DaLWN72To6KOgD/3G/huA==",
+      "version": "3.64.0",
+      "license": "MIT",
+      "package": "@tabler/icons"
+    },
+    {
+      "id": "font-noto-sans-tamil",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/noto-sans-tamil/-/noto-sans-tamil-6.0.1.tgz",
+      "integrity": "sha512-sZ07dsNuNWTEjYm68wtTmVqQIXcEKfjGEEn7IJEl7oU4gublbOKB3F2XkmTsq9RmFb7gQuNaFPCTcdKKdvjiTg==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/noto-sans-tamil"
+    },
+    {
+      "id": "font-noto-serif-tamil",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/noto-serif-tamil/-/noto-serif-tamil-6.0.1.tgz",
+      "integrity": "sha512-sGlzoLANwSx6ffxzNL2KcOOGXUFfOIGv8Pa6cYicV/Il4FN3N5CQzDWXGyX7YaRbfchZWLckXuUAF7Vl95dMow==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/noto-serif-tamil"
+    },
+    {
+      "id": "font-catamaran",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/catamaran/-/catamaran-6.0.0.tgz",
+      "integrity": "sha512-jST1qEl7ctoGsS5e4omIT34CjQWlXUsrlSAdsnSqkPaPqsLOX/r7MPkXxtBByCim3OsgxqZiR9UzGtH9oELAqw==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/catamaran"
+    },
+    {
+      "id": "font-mukta-malar",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/mukta-malar/-/mukta-malar-6.0.0.tgz",
+      "integrity": "sha512-tpIQozq7Y2A3Iop3ohb+eilBNjPCxNMR+YI9vBCtowlNIjjZAYCW4M1x9aT4BwoCHgIcJfaBY9KNFWdIEd9DKA==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/mukta-malar"
+    },
+    {
+      "id": "font-hind-madurai",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/hind-madurai/-/hind-madurai-6.0.0.tgz",
+      "integrity": "sha512-7tAcyG5qwfECq4wRgD0LJRfsgvjLNM6lB7RKUd03+M/YXK2iqStUCpqn9GeMxdqNAq8feoguR6eeaougPkZ1/A==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/hind-madurai"
+    },
+    {
+      "id": "font-inter",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz",
+      "integrity": "sha512-lQb2D94cYgDZBCXDv8N9LUyogl7BaUOoCsn1moNssfGnNXQ0tb237OOjIor8CbF4j6i0QGPwn1pLi501eKofog==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/inter"
+    },
+    {
+      "id": "font-space-grotesk",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/space-grotesk/-/space-grotesk-6.0.2.tgz",
+      "integrity": "sha512-8gK8Ap75z//mHyxKNRoMByYel89sJ421bC9p1PDShgcqIWnrtr3PoSZOVSxVL/2OMxNBskpc5UR4D7EzWCTWgQ==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/space-grotesk"
+    },
+    {
+      "id": "font-dm-sans",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/dm-sans/-/dm-sans-6.0.2.tgz",
+      "integrity": "sha512-gEUK0ddityadwTmVumBQ2QOPhk7Ik118s2S/PC0k5pudeAJxMM3fZcck8xEiVT1SZT7D0+3TdA16gXlStF2C8w==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/dm-sans"
+    },
+    {
+      "id": "font-manrope",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/manrope/-/manrope-6.0.0.tgz",
+      "integrity": "sha512-pTldgFprcYAlytmANfVkeJ/BUg3I+kWhTH39o0iP1G1kayVJ/Wd9PWwAhRsZ+zD3pmn9jBLF1sG094Ge+Z+d0Q==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/manrope"
+    },
+    {
+      "id": "font-jetbrains-mono",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/jetbrains-mono/-/jetbrains-mono-6.0.2.tgz",
+      "integrity": "sha512-aXZcShfPkEzCVVQ5qytl3U+IpYH70vXWp7Cw9BNW3fjpUG+6euNo+kmub1sE/wBV6iNXe07/1HbqFSXIzJYu2Q==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/jetbrains-mono"
+    },
+    {
+      "id": "font-oswald",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/oswald/-/oswald-6.0.2.tgz",
+      "integrity": "sha512-62wPv9NFWTgirwLFbtf+ZPcNNyoFkkb1rlr2MmHYZ7wrtPt3l1bwmj/p7pZl8FeoAsRc+gyK05EtHNd1OZoRgg==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/oswald"
+    },
+    {
+      "id": "font-bebas-neue",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/bebas-neue/-/bebas-neue-6.0.1.tgz",
+      "integrity": "sha512-qZNDN7TWMmv1gmuhk4d3gHo3HKaXQZbeN0NseGuSG5a1b2YRwoE7F+A5qroXwbCNCrI71iLOQagbNyYpGWRkow==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/bebas-neue"
+    },
+    {
+      "id": "font-anton",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/anton/-/anton-6.0.2.tgz",
+      "integrity": "sha512-qCIkpE46xn17LiksvUl7EGnLELVqJ9MZv/naEbLQnxaZ9CdawSM59TyXr2vJMVRuZwA5AOAD8wZ6a7FbHiFOUQ==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/anton"
+    },
+    {
+      "id": "font-archivo-black",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/archivo-black/-/archivo-black-6.0.1.tgz",
+      "integrity": "sha512-TrZ1YvBMU2aTRTTrm02LuuOVAdgppxrbAONPZ38PhXbQCsUMmXm5B7JGDl+kBvB46dbcJmkXTv2/ql3szbExxA==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/archivo-black"
+    },
+    {
+      "id": "font-playfair-display",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/playfair-display/-/playfair-display-6.0.2.tgz",
+      "integrity": "sha512-OFCgpdrBzd8ULeo39qC5/mvTqlfmiWdJ0ZRoJHAyrHDXI48IrqKRTCPdlRUMdwD/nJ9o1nG72LHq7gNip7x8Iw==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/playfair-display"
+    },
+    {
+      "id": "font-cinzel",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/cinzel/-/cinzel-6.0.1.tgz",
+      "integrity": "sha512-VMzwS6j3qqsfhwQNaazKRQYBbVpn2uLcX/8qHlbqEELcyclgo8chain0cW25GNxT6HgyfhFrcczu53x0wtukrQ==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/cinzel"
+    },
+    {
+      "id": "font-cormorant-garamond",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz",
+      "integrity": "sha512-z+hNc03PJWWP/XQq663NWtdOQn+toDbSsCsDbblaT4DojPBrMduYjX8JGeeMcswbmuuYrlFlllAYIufMKeo1cQ==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/cormorant-garamond"
+    },
+    {
+      "id": "font-noto-sans",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/noto-sans/-/noto-sans-6.0.2.tgz",
+      "integrity": "sha512-KI36rnerUgBetTvRNg0XCvOo7j9JtxUDbm6SWOGbl1EniEdB5ENkDI/FUnbpD6OtqjCCWbPKnn8VJaj56a2hLg==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/noto-sans"
+    },
+    {
+      "id": "font-noto-serif",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/noto-serif/-/noto-serif-6.0.2.tgz",
+      "integrity": "sha512-SQWKbS+H5V9LiK9vYaNwnngUJZ+pO/uzWzy3S74yk38BVEARGtj7zQ0wX9mdYAySoY+TsvH0H55MJjQG7DIeBg==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/noto-serif"
+    },
+    {
+      "id": "font-montserrat",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/montserrat/-/montserrat-6.0.2.tgz",
+      "integrity": "sha512-rBiZLWwmnKvWrG9VpoNoYMHK3Rx/1iM0K4EVVIW1+X6iGKQjqDFBNomjL/lea5ElBZ9ppb4vOwyA3lrclYXCKg==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/montserrat"
+    },
+    {
+      "id": "font-poppins",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/poppins/-/poppins-6.0.0.tgz",
+      "integrity": "sha512-H1aENz9cCd0b5L5S/wFGo7/kyFzX0JpJ4jwjw3xpVstzbIKjnpgZ4oRmVx0ALn57+0OvrHq+0zf4e14ZiCO9TA==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/poppins"
+    },
+    {
+      "id": "font-raleway",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/raleway/-/raleway-6.0.2.tgz",
+      "integrity": "sha512-19WsrGwn9gRmlY+97MmyOyT/g1vWILPILhjCOtxj6UzNT+ymDInWTf42SxZezxsfrQgEGqiUUa6CHR7b8MxVpg==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/raleway"
+    },
+    {
+      "id": "font-barlow-condensed",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/barlow-condensed/-/barlow-condensed-6.0.2.tgz",
+      "integrity": "sha512-aUEP1DM6ot/sG3wNwPseY0nNSoxZgDehH8K1sCXFWqEGJ1J+7gk0hLI5QIbjhGOAiVHTlweMaEtqg1ZpJamwKQ==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/barlow-condensed"
+    },
+    {
+      "id": "font-sora",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/sora/-/sora-6.0.2.tgz",
+      "integrity": "sha512-CCDdcIzsoKfheRBoC9WV3Wf7KUcPbZDB2OCRanG7Q2Pz9bCISiNM9L5G93ttHy+VULkiLb0VZFPCAwBXpqGtMA==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/sora"
+    },
+    {
+      "id": "font-outfit",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/outfit/-/outfit-6.0.1.tgz",
+      "integrity": "sha512-W9g+kf6orOSPXuWWn4r9FwOUvkiLMu/FP93PjWx2x3D1CV2GbqiapI0HEu1xwC52OKivZ7aaPjzzbpMAsHdeiw==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/outfit"
+    },
+    {
+      "id": "font-ibm-plex-mono",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/ibm-plex-mono/-/ibm-plex-mono-6.0.2.tgz",
+      "integrity": "sha512-V/9XUpu/iwziyfqqoXkUIaj5ZtlEqXOazKImPg9WSL2vlx4GK1zUhSgnquJuv8S4f+FGAl9YdQCBsa16OR0sig==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/ibm-plex-mono"
+    },
+    {
+      "id": "font-fira-code",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/fira-code/-/fira-code-6.0.1.tgz",
+      "integrity": "sha512-YGLQR391SziXXa30RL0/MlJl/WvpPjmJcaJzYl+OIVJeKfmO4hMkMjcbVUUNJ47SvdE4KD3ed3+uZesQhr1XAg==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/fira-code"
+    },
+    {
+      "id": "font-roboto-mono",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/roboto-mono/-/roboto-mono-6.0.1.tgz",
+      "integrity": "sha512-l18dybjEyAeyqQWxbzVDiC6Don80ZxyZhTY3uS3bxXjuRKnMII9YLbyfRpkxMl5z+ErXh7l3seqCtZHn4It6cA==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/roboto-mono"
+    },
+    {
+      "id": "font-noto-sans-symbols",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/noto-sans-symbols/-/noto-sans-symbols-6.0.1.tgz",
+      "integrity": "sha512-w1/3F5uD1pHUpuywIWKKAYxkkoEgN5dlC/w4jZyD1F5+mR0eeaTImdGen3IePNh/GeJ56uWkJvwoXfk+izjURw==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/noto-sans-symbols"
+    },
+    {
+      "id": "font-urbanist",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/urbanist/-/urbanist-6.0.2.tgz",
+      "integrity": "sha512-mzEgdZLbAUNjglOjk230BahZQT0C1yMPhP+Pt64cSRCKDbIM/5BgfG7nKWnEQrIbKtfhK47LTCvj8H+EhKQaRg==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/urbanist"
+    },
+    {
+      "id": "font-work-sans",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/work-sans/-/work-sans-6.0.2.tgz",
+      "integrity": "sha512-AXoRwrvERGPWO5KKoyBKR4cvfCwYsuyIXaiw8q4Pgfb+Fhcit4Z7dPi7P0QcxYAWSoFSuplyJJ+v5WCK8fNQSw==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/work-sans"
+    },
+    {
+      "id": "font-lora",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/lora/-/lora-6.0.2.tgz",
+      "integrity": "sha512-PzW/Ukd0HOSHxC1FOCLXynEcoH8tVgdM5pQ+SMLRoje5N5WKk9fU5ZV1BR7OmikyqTJa0U+sgzuO2voR1gx6xw==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/lora"
+    },
+    {
+      "id": "font-public-sans",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/public-sans/-/public-sans-6.0.2.tgz",
+      "integrity": "sha512-AonFgkKHO/HuKfi2/BO4Kij9oKZ53hQfMj2qcqeKuXeqzzywNPFmGhz0M67Cn2Bf18bnhewEhfOL22Zfa3yITA==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/public-sans"
+    },
+    {
+      "id": "font-source-serif-4",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/source-serif-4/-/source-serif-4-6.0.3.tgz",
+      "integrity": "sha512-5WodmN1AzpDmLp8ILLolaWMinj2cv03WyE7ymLPzueKcj9gzFZxmgDuOuCpnS33wQiaycRRJAUW3phL69mva5Q==",
+      "version": "6.0.3",
+      "license": "OFL-1.1",
+      "package": "@fontsource/source-serif-4"
+    },
+    {
+      "id": "font-rubik",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/rubik/-/rubik-6.0.1.tgz",
+      "integrity": "sha512-xYbhAUEQTFCfokXFM9I9ldUYMxBsfb9JJSt+sAJCSbNjuBTRvpQ3PqoIUmGFu+L5GcM+EVezgdQqy8VpJbUXvQ==",
+      "version": "6.0.1",
+      "license": "OFL-1.1",
+      "package": "@fontsource/rubik"
+    },
+    {
+      "id": "font-rajdhani",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/rajdhani/-/rajdhani-6.0.0.tgz",
+      "integrity": "sha512-b8ULzeQhYonGxOKEfzGKRb+qpleUmuQlYdbK3XfW6kgPgC4dsy4+mN17YMhRHI+H9AXenHhCsYlenfgnoY38qw==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/rajdhani"
+    },
+    {
+      "id": "font-chakra-petch",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/chakra-petch/-/chakra-petch-6.0.2.tgz",
+      "integrity": "sha512-uAJxoRYhNhMt04DTynjhuyaD7AHJ0z8o65+xE31QM/Px2FkAo7dLdLmP7FHX1pau2Re9ppcIK+oG2/lxgxY18g==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/chakra-petch"
+    },
+    {
+      "id": "font-bungee",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/bungee/-/bungee-6.0.2.tgz",
+      "integrity": "sha512-ymYrcOYSP6Qb5exow249nE1fNVMV6TtUZTwFYj5/wq1HN3yHeNSDRuuTl1a2RQxjCaEYePDiwTNO27WsPY19bQ==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/bungee"
+    },
+    {
+      "id": "font-teko",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/teko/-/teko-6.0.0.tgz",
+      "integrity": "sha512-8GT7ycI52Tfd/02O/0YNGN7qe2VgqIpHgNvEGx/dY7EQvlDx+VXr3m1mMtZD8e78bT0/vnvIuiWl7gnK3pTxFA==",
+      "version": "6.0.0",
+      "license": "OFL-1.1",
+      "package": "@fontsource/teko"
+    },
+    {
+      "id": "font-merriweather",
+      "kind": "font",
+      "format": "tar",
+      "url": "https://registry.npmjs.org/@fontsource/merriweather/-/merriweather-6.0.2.tgz",
+      "integrity": "sha512-wlQtsG37M+3tBxaYhkfHJdpKAVeArWGI/7nUrYCSNjaXoVjTQ+fOUjB1Plv2jlGMPngOQAOqiGI+UWw33c23dw==",
+      "version": "6.0.2",
+      "license": "OFL-1.1",
+      "package": "@fontsource/merriweather"
+    },
+    {
+      "id": "kenney-interface-sounds",
+      "kind": "sfx",
+      "format": "tar",
+      "url": "https://codeload.github.com/Calinou/kenney-interface-sounds/tar.gz/4596a49eaf5a533948d49a47467f606bcdea70ff",
+      "sha256": "33aca5a91a94a7228ded3a73d44427e18df45d96cc5d2fac1e1ba156506889e4",
+      "size": 1718084,
+      "version": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "kenney-ui-audio",
+      "kind": "sfx",
+      "format": "tar",
+      "url": "https://codeload.github.com/Calinou/kenney-ui-audio/tar.gz/8c3d81b9159d058c444f89d12d518276b0b09345",
+      "sha256": "cd432e0e6203ea8fcf6932dd5437cef4fc53342e7bac94a2d49ecee712066da4",
+      "size": 1706052,
+      "version": "8c3d81b9159d058c444f89d12d518276b0b09345",
+      "license": "CC0-1.0"
+    }
+  ]
+}

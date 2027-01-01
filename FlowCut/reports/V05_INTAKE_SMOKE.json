@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "note": "Offline synthetic input; no real user approval/reference viewing, packages or GPU production. Missing GPU/runtime correctly blocked. Temporary directories removed.",
+  "steps": [
+    {
+      "command": "initialize",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"layout_ready\": true,\n  \"first_setup\": true,\n  \"home\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared\",\n  \"runtime_id\": \"v05\",\n  \"seeded_packs\": 14,\n  \"python\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v05/venv/bin/python\",\n  \"runtime_installed\": false,\n  \"global_skill\": null,\n  \"message\": \"Shared folders are ready. Only install missing tools using the documented setup; run check-engine first.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "initialize",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"layout_ready\": true,\n  \"first_setup\": false,\n  \"home\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared\",\n  \"runtime_id\": \"v05\",\n  \"seeded_packs\": 0,\n  \"python\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v05/venv/bin/python\",\n  \"runtime_installed\": false,\n  \"global_skill\": null,\n  \"message\": \"Shared folders are ready. Only install missing tools using the documented setup; run check-engine first.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "resource-check",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"catalogue_records\": 1109,\n  \"pinned_packs\": 45,\n  \"starter_assets_verified\": 2732,\n  \"errors\": [],\n  \"credit\": \"Powered by Poly Haven (https://polyhaven.com)\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "motion-check",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"recipes\": 20,\n  \"local_helpers\": 17,\n  \"optional_upstream\": 3,\n  \"errors\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "check-engine",
+      "exit_code": 1,
+      "output": "{\n  \"passed\": false,\n  \"runtime_id\": \"v05\",\n  \"checks\": {\n    \"shared_layout\": {\n      \"pass\": true,\n      \"detail\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared\"\n    },\n    \"runtime_python\": {\n      \"pass\": false,\n      \"detail\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v05/venv/bin/python\"\n    },\n    \"python-freeze.txt\": {\n      \"pass\": false,\n      \"detail\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v05/python-freeze.txt\"\n    },\n    \"package-lock.json\": {\n      \"pass\": false,\n      \"detail\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v05/package-lock.json\"\n    },\n    \"install-receipt.json\": {\n      \"pass\": false,\n      \"detail\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v05/install-receipt.json\"\n    },\n    \"hyperframes\": {\n      \"pass\": false,\n      \"detail\": \"Install upstream HyperFrames and its official skill/launcher first (see INITIALIZE_ANTIGRAVITY.md).\"\n    },\n    \"resource_integrity\": {\n      \"passed\": true,\n      \"catalogue_records\": 1109,\n      \"pinned_packs\": 45,\n      \"starter_assets_verified\": 2732,\n      \"errors\": [],\n      \"credit\": \"Powered by Poly Haven (https://polyhaven.com)\"\n    },\n    \"motion_registry\": {\n      \"passed\": true,\n      \"recipes\": 20,\n      \"local_helpers\": 17,\n      \"optional_upstream\": 3,\n      \"errors\": []\n    },\n    \"gpu\": {\n      \"time\": \"2026-12-31T18:48:50.690738+00:00\",\n      \"deep\": false,\n      \"passed\": false,\n      \"checks\": {\n        \"nvidia_smi\": {\n          \"pass\": false,\n          \"detail\": \"[Errno 2] No such file or directory: 'nvidia-smi'\"\n        },\n        \"torch_cuda\": {\n          \"pass\": false,\n          \"detail\": \"No module named 'torch'\"\n        },\n        \"nvenc\": {\n          \"pass\": false,\n          \"detail\": \"ffmpeg exited 255: [h264_nvenc @ 0x55bbab7cf0c0] Cannot load libcuda.so.1\\n[vost#0:0/h264_nvenc @ 0x55bbab7d8600] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.\\n[vf#0:0 @ 0x55bbab7f3580] Error sending frames to consumers: Operation not permitted\\n[vf#0:0 @ 0x55bbab7f3580] Task finished with error code: -1 (Operation not permitted)\\n[vf#0:0 @ 0x55bbab7f3580] Terminating thread with return code -1 (Operation not permitted)\\n[vost#0:0/h264_nvenc @ 0x55bbab7d8600] Could not open encoder before EOF\\n[vost#0:0/h264_nvenc @ 0x55bbab7d8600] Task finished with error code: -22 (Invalid argument)\\n[vost#0:0/h264_nvenc @ 0x55bbab7d8600] Terminating thread with return code -22 (Invalid argument)\\n[out#0/mp4 @ 0x55bbab7d7d80] Nothing was written into output file, because at least one of its streams received no packets.\\n\"\n        },\n        \"nvdec\": {\n          \"pass\": false,\n          \"detail\": \"ffmpeg exited 255: [h264_nvenc @ 0x55eef05750c0] Cannot load libcuda.so.1\\n[vost#0:0/h264_nvenc @ 0x55eef057e600] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.\\n[vf#0:0 @ 0x55eef0599580] Error sending frames to consumers: Operation not permitted\\n[vf#0:0 @ 0x55eef0599580] Task finished with error code: -1 (Operation not permitted)\\n[vf#0:0 @ 0x55eef0599580] Terminating thread with return code -1 (Operation not permitted)\\n[vost#0:0/h264_nvenc @ 0x55eef057e600] Could not open encoder before EOF\\n[vost#0:0/h264_nvenc @ 0x55eef057e600] Task finished with error code: -22 (Invalid argument)\\n[vost#0:0/h264_nvenc @ 0x55eef057e600] Terminating thread with return code -22 (Invalid argument)\\n[out#0/mp4 @ 0x55eef057dd80] Nothing was written into output file, because at least one of its streams received no packets.\\n\"\n        },\n        \"ctranslate2_cuda\": {\n          \"pass\": false,\n          \"detail\": \"No module named 'ctranslate2'\"\n        },\n        \"browser_webgl\": {\n          \"pass\": false,\n          \"detail\": \"node exited 1: node:internal/modules/run_main:107\\n    triggerUncaughtException(\\n    ^\\n\\nbrowserType.launch: Executable doesn't exist at /tmp/flowcut-v05-smoke-1t57eurz/shared/cache/browsers/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell\\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\\n\u2551 Looks like Playwright was just installed or updated.       \u2551\\n\u2551 Please run the following command to download new browsers: \u2551\\n\u2551                                                            \u2551\\n\u2551     npx playwright install                                 \u2551\\n\u2551                                                            \u2551\\n\u2551 <3 Playwright Team                                         \u2551\\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\\n    at /workspace/scratch/27d42ac20ef9/work/FlowCut/scripts/gpu-browser.mjs:12:32\\n    at async node:internal/modules/esm/loader:647:26 {\\n  log: [],\\n  name: 'Error'\\n}\\n\\nNode.js v24.24.0\\n\"\n        }\n      }\n    }\n  },\n  \"install_performed\": false,\n  \"message\": \"I checked the existing tools without reinstalling anything.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "new-project v05_smoke_test --aspect 9:16 --audio /tmp/flowcut-v05-smoke-1t57eurz/test.wav --research /tmp/flowcut-v05-smoke-1t57eurz/research.md --references /tmp/flowcut-v05-smoke-1t57eurz/reference.md",
+      "exit_code": 0,
+      "output": "{\n  \"path\": \"/workspace/scratch/27d42ac20ef9/work/FlowCut/projects/v05_smoke_test\",\n  \"audio_only_supported\": true,\n  \"research_present\": true,\n  \"project_grill\": {\n    \"passed\": true,\n    \"status\": \"needs_confirmation\",\n    \"reference_route\": {\n      \"reference_sha256\": \"13043bd2c609ac7ce4ea6429c6dd0216f4716f6f6aeeb6171d2ea157cc036f43\",\n      \"preferences_sha256\": \"71444aa3fa1d769cbeebb043742199f7aee766ef8f71b2a3b684bdaadb110937\",\n      \"links\": [\n        \"https://youtu.be/476f-Ymd5cA\"\n      ],\n      \"route\": \"reference\",\n      \"project_grill_required\": true,\n      \"message\": \"Let us choose a style for this video and confirm your choices.\"\n    },\n    \"saved_defaults\": {\n      \"status\": \"pending_grill_me\",\n      \"languages\": [\n        \"Tamil\",\n        \"English\"\n      ],\n      \"aspect_ratios\": [\n        \"16:9\",\n        \"9:16\"\n      ],\n      \"preferred_styles\": [],\n      \"avoid\": [\n        \"unmotivated transitions\",\n        \"irrelevant stock\",\n        \"AI-slop layouts\",\n        \"repeated zooms\",\n        \"unlicensed media\"\n      ],\n      \"fonts\": [],\n      \"sound_design\": \"narration-first\",\n      \"default_review_mode\": \"standard\",\n      \"notes\": \"Optional global creative defaults only; each new project confirms its own Project Grill Me. Never silently assume preferences.\"\n    },\n    \"choices\": [\n      {\n        \"id\": \"documentary\",\n        \"description\": \"Evidence, archival photos, restrained camera movement and document highlights\",\n        \"status\": \"builtin\",\n        \"family\": \"documentary\"\n      },\n      {\n        \"id\": \"business\",\n        \"description\": \"Clean editorial grids, sourced comparisons, case-study storytelling\",\n        \"status\": \"builtin\",\n        \"family\": \"business\"\n      },\n      {\n        \"id\": \"tech\",\n        \"description\": \"Real screenshots, product highlights, cursor-guided demonstrations\",\n        \"status\": \"builtin\",\n        \"family\": \"tech\"\n      },\n      {\n        \"id\": \"education\",\n        \"description\": \"Accessible diagrams, annotated maps and clear demonstrations\",\n        \"status\": \"builtin\",\n        \"family\": \"education\"\n      },\n      {\n        \"id\": \"cinematic\",\n        \"description\": \"Atmosphere, depth and selected original hero shots\",\n        \"status\": \"builtin\",\n        \"family\": \"cinematic\"\n      },\n      {\n        \"id\": \"minimal\",\n        \"description\": \"Strong hierarchy, generous space and calm layouts\",\n        \"status\": \"builtin\",\n        \"family\": \"minimal\"\n      },\n      {\n        \"id\": \"short-form\",\n        \"description\": \"Immediate hook, clear key phrases and intentional changes\",\n        \"status\": \"builtin\",\n        \"family\": \"short-form\"\n      }\n    ],\n    \"review_modes\": {\n      \"quick\": 0,\n      \"standard\": 1,\n      \"deep\": 2\n    },\n    \"answer_template\": \"/workspace/scratch/27d42ac20ef9/work/FlowCut/templates/project-grill.example.json\",\n    \"message\": \"What should this particular video look and feel like? Confirm a saved style, a reference style or a custom look.\"\n  },\n  \"next\": \"Confirm this video\u2019s style choices before editing.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "resume-project v05_smoke_test",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"next_stage\": \"project_grill\",\n  \"reason\": \"Finish and confirm Project Grill Me first\",\n  \"message\": \"Let's choose the editing style for this video.\",\n  \"stages\": [\n    {\n      \"step\": \"intake\",\n      \"description\": \"I am checking your audio and research.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"transcript\",\n      \"description\": \"I am listening to your narration and finding where each sentence begins.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"catalog\",\n      \"description\": \"I am finding suitable pictures, clips, textures and sounds.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"matches\",\n      \"description\": \"I am choosing visuals that explain each part of your story.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"direction\",\n      \"description\": \"I am deciding how each scene should look and move.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"timeline\",\n      \"description\": \"I am checking that everything appears at the right moment.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"preview\",\n      \"description\": \"I am creating a first version of your video.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"review\",\n      \"description\": \"I am watching the first version and fixing anything that looks or sounds wrong.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"render\",\n      \"description\": \"I am creating the high-quality video.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"final_verify\",\n      \"description\": \"I am checking the finished video before sharing it.\",\n      \"status\": \"pending\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "transcribe v05_smoke_test /tmp/flowcut-v05-smoke-1t57eurz/test.wav",
+      "exit_code": 1,
+      "output": "",
+      "stderr": "BLOCKED: Finish and confirm Project Grill Me first\n"
+    },
+    {
+      "command": "approve-project v05_smoke_test /tmp/flowcut-v05-smoke-1t57eurz/answers.json",
+      "exit_code": 1,
+      "output": "",
+      "stderr": "BLOCKED: Confirm the actual Project Grill Me choices with the user first\n"
+    },
+    {
+      "command": "approve-project v05_smoke_test /tmp/flowcut-v05-smoke-1t57eurz/answers.json --confirmed",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"style\": \"documentary\",\n  \"review_mode\": \"quick\",\n  \"reviewer_budget\": 0,\n  \"message\": \"Your editing style is confirmed for this video.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "resume-project v05_smoke_test",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"next_stage\": \"intake\",\n  \"reason\": \"Next unfinished stage\",\n  \"message\": \"I am checking your audio and research.\",\n  \"stages\": [\n    {\n      \"step\": \"intake\",\n      \"description\": \"I am checking your audio and research.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"transcript\",\n      \"description\": \"I am listening to your narration and finding where each sentence begins.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"catalog\",\n      \"description\": \"I am finding suitable pictures, clips, textures and sounds.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"matches\",\n      \"description\": \"I am choosing visuals that explain each part of your story.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"direction\",\n      \"description\": \"I am deciding how each scene should look and move.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"timeline\",\n      \"description\": \"I am checking that everything appears at the right moment.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"preview\",\n      \"description\": \"I am creating a first version of your video.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"review\",\n      \"description\": \"I am watching the first version and fixing anything that looks or sounds wrong.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"render\",\n      \"description\": \"I am creating the high-quality video.\",\n      \"status\": \"pending\"\n    },\n    {\n      \"step\": \"final_verify\",\n      \"description\": \"I am checking the finished video before sharing it.\",\n      \"status\": \"pending\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "update-tools v06-candidate",
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"runtime_id\": \"v06-candidate\",\n  \"active_unchanged\": \"v05\",\n  \"path\": \"/tmp/flowcut-v05-smoke-1t57eurz/shared/runtimes/v06-candidate\",\n  \"message\": \"Candidate prepared. Install/test it explicitly; do not replace the existing runtime.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "update-tools v06-candidate --promote",
+      "exit_code": 1,
+      "output": "",
+      "stderr": "BLOCKED: Candidate qualification missing; run target GPU, regression and representative real render checks\n"
+    }
+  ]
+}

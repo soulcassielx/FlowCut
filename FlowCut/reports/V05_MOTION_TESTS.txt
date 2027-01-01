@@ -1,0 +1,2 @@
+PASS: 17 local recipes, 1,530 sequential samples, 136 out-of-order seeks, all role values and compact GSAP timeline adapters. No actual renderer/GPU invoked.
+PASS: direct role-state application to a DOM-like test object.

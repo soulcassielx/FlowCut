@@ -1,0 +1,11 @@
+{
+  "agent_run_id": "REPLACE",
+  "fresh_context": true,
+  "video_sha256": "REPLACE",
+  "verdict": "fail",
+  "evidence_checked": [
+    "final frames and render telemetry"
+  ],
+  "summary": "Example only",
+  "match_context_sha256": "REPLACE_WITH_CURRENT_MATCH_CONTEXT_SHA256"
+}

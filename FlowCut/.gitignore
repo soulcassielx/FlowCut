@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+upstream/
+registry/lock.json
+reports/runtime*
+asset-library/drive-cache/
+asset-library/local/
+projects/*/
+!projects/.gitkeep
+__pycache__/
+*.pyc
+*.env
+config/google-drive.local.json
+
+asset-library/resource-cache/
+
+style-profiles/references/

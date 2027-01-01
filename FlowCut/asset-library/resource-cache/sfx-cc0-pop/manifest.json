@@ -1,0 +1,33 @@
+{
+  "source_id": "sfx-cc0-pop",
+  "version": "3d83d987d658601d8a1269eb691622bdcd427335",
+  "items": [
+    {
+      "id": "r-eb01126da50e2fecad2706e9e38eb2c7",
+      "source_id": "sfx-cc0-pop",
+      "name": "sfx-cc0-pop",
+      "kind": "sfx",
+      "path": "files/sfx-cc0-pop.ogg",
+      "sha256": "aaccb740ee19515ec7f11e6002da20d4089ff3d31cfe2ccf26ad12daaf377068",
+      "size": 4812,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/ethernel0/sounds/776016/",
+      "creator": "ethernel0",
+      "tags": [
+        "bubble",
+        "cc0",
+        "one",
+        "pop",
+        "reveal",
+        "sfx",
+        "shot"
+      ],
+      "license_file": "LICENSE.txt",
+      "member": null,
+      "status": "candidate",
+      "license_sha256": "9340efc53ab58969041087c3d4bd37fe96d84b91a102c354aba5e29ed9700230"
+    }
+  ],
+  "time": "2026-12-30T21:14:05.690817+00:00"
+}

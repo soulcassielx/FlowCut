@@ -1,0 +1,34 @@
+{
+  "source_id": "sfx-cc0-tick",
+  "version": "3d83d987d658601d8a1269eb691622bdcd427335",
+  "items": [
+    {
+      "id": "r-0dc8e9252d667f28bb80834bacf75580",
+      "source_id": "sfx-cc0-tick",
+      "name": "sfx-cc0-tick",
+      "kind": "sfx",
+      "path": "files/sfx-cc0-tick.ogg",
+      "sha256": "7f832454b8a49e95237bfe40a81da20d82b00a2074e8789393fa6a0b75678cff",
+      "size": 4016,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/Squirrel_404/sounds/683048/",
+      "creator": "Squirrel_404",
+      "tags": [
+        "cc0",
+        "click",
+        "interface",
+        "one",
+        "sfx",
+        "shot",
+        "tap",
+        "tick"
+      ],
+      "license_file": "LICENSE.txt",
+      "member": null,
+      "status": "candidate",
+      "license_sha256": "9bf4690a91e749281637f609532b94f55166fab2fafe1572d146be66bca866c6"
+    }
+  ],
+  "time": "2026-12-30T21:14:08.383738+00:00"
+}

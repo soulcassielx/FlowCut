@@ -1,0 +1,8 @@
+{
+  "runtime_id":"REPLACE",
+  "gpu_passed":false,
+  "offline_tests_passed":false,
+  "representative_render_passed":false,
+  "hashes":{"python-freeze.txt":"REPLACE","package-lock.json":"REPLACE","install-receipt.json":"REPLACE"},
+  "proofs":{"gpu":{"path":"ABSOLUTE_PATH_TO_ACTUAL_DEEP_GPU_REPORT","sha256":"REPLACE"},"tests":{"path":"ABSOLUTE_PATH_TO_ACTUAL_OFFLINE_TEST_LOG","sha256":"REPLACE"},"render":{"path":"ABSOLUTE_PATH_TO_ACTUAL_HARDWARE_VERIFIED_RENDER_RECEIPT","sha256":"REPLACE"}}
+}

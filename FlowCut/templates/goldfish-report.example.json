@@ -1,0 +1,23 @@
+{
+  "role": "visual",
+  "agent_run_id": "REPLACE_WITH_ACTUAL_FRESH_AGENT_RUN_ID",
+  "fresh_context": true,
+  "preview_sha256": "REPLACE_WITH_ACTUAL_PREVIEW_SHA256",
+  "timeline_sha256": "REPLACE_WITH_ACTUAL_TIMELINE_SHA256",
+  "verdict": "fail",
+  "evidence_checked": [
+    "preview/frames/00000000.jpg",
+    "plan/DIRECTION.md"
+  ],
+  "summary": "Example only: independently inspect actual files, never copy an example as a result.",
+  "findings": [
+    {
+      "severity": "major",
+      "frame": 0,
+      "issue": "Example placeholder",
+      "status": "open",
+      "repair": "Replace with actual issue or empty findings if genuinely passing."
+    }
+  ],
+  "match_context_sha256": "REPLACE_WITH_CURRENT_MATCH_CONTEXT_SHA256"
+}

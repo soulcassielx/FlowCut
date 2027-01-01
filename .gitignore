@@ -1,0 +1,17 @@
+# Private data and runtime artifacts must not be pushed.
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/node_modules/
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/credentials.json
+**/embedding-cache/
+**/drive-cache/
+**/asset-library/local/*
+!**/asset-library/local/.gitkeep
+FlowCut/projects/*
+!FlowCut/projects/.gitkeep
+# Preserve the shipped example configurations (review changes before committing).

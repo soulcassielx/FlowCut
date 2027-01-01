@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "styles": [
+    {
+      "id": "documentary",
+      "family": "documentary",
+      "name": "Investigative documentary",
+      "description": "Evidence, archival photos, restrained camera movement and document highlights",
+      "palette": "Warm paper or dark editorial; use sources and dates",
+      "techniques": [
+        "slow, purposeful parallax and clear chronological reveals"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "business",
+      "family": "business",
+      "name": "Business and editorial documentary",
+      "description": "Clean editorial grids, sourced comparisons, case-study storytelling",
+      "palette": "Neutral background and one accent",
+      "techniques": [
+        "matched cards and restrained charts"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "tech",
+      "family": "tech",
+      "name": "Technology and product editorial",
+      "description": "Real screenshots, product highlights, cursor-guided demonstrations",
+      "palette": "Modern, consistent product-inspired palette",
+      "techniques": [
+        "smooth interface focus and feature diagrams"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "education",
+      "family": "education",
+      "name": "Educational and science",
+      "description": "Accessible diagrams, annotated maps and clear demonstrations",
+      "palette": "Readable explanatory palette",
+      "techniques": [
+        "draw paths and reveal one idea at a time"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "cinematic",
+      "family": "cinematic",
+      "name": "Cinematic and speculative",
+      "description": "Atmosphere, depth and selected original hero shots",
+      "palette": "Controlled light and contrast",
+      "techniques": [
+        "smooth camera travel and measured reveals"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "minimal",
+      "family": "minimal",
+      "name": "Minimal editorial",
+      "description": "Strong hierarchy, generous space and calm layouts",
+      "palette": "Limited palette with high contrast",
+      "techniques": [
+        "precise type and graphic motion"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "short-form",
+      "family": "short-form",
+      "name": "Fast short-form",
+      "description": "Immediate hook, clear key phrases and intentional changes",
+      "palette": "Distinct but restrained accent",
+      "techniques": [
+        "speech-synced emphasis and motivated cuts"
+      ],
+      "status": "builtin",
+      "avoid": [
+        "unmotivated transitions",
+        "filler visuals",
+        "unreadable text"
+      ]
+    },
+    {
+      "id": "how-things-work",
+      "family": "education",
+      "name": "How Things Work — Everyday Technology Explainer",
+      "status": "builtin",
+      "description": "Faceless, benefit-led Instagram Reels that explain hidden everyday technology to curious non-experts through original animated diagrams, clean kinetic typography, selective exploded/cutaway visuals and verified examples. Suggested 30–45 seconds at 9:16. No repository-promotion CTA by default; run project-specific Grill Me.",
+      "palette": "Recommended clean black/white or soft neutral base, with one vivid cyan accent (#21CDFD) from the prior channel concept; confirm the actual palette in each project's Grill Me.",
+      "origin": {
+        "basis": "Prior channel-planning discussion (Create Explainer Channel, 1 January 2027), including proposed audience, topic pillars and visual identity; implemented as an original built-in preset, not an externally observed or approved exact reference style.",
+        "reference_context": "How do VPNs work? Instagram reel referenced in the previous chat: https://www.instagram.com/reel/DbMLiRAAl1L/",
+        "limitation": "Reference clip was not inspected in this update. The preset is based on the previous conversation's channel direction. Do not claim exact reference timing, fonts, footage, transitions or sound; analyze an authorized accessible reference during a project when requested."
+      },
+      "defaults": {
+        "audience": "Tech-curious everyday users, beginner/intermediate, global; prior proposed core age 18–30 (not an exclusion rule)",
+        "platform": "Instagram Reels / YouTube Shorts",
+        "aspect": "9:16",
+        "duration_seconds_range": [
+          30,
+          45
+        ],
+        "output_suggestion": {
+          "width": 1080,
+          "height": 1920,
+          "fps": 30
+        },
+        "language": "Simple conversational English unless user chooses Tamil or another narration language",
+        "positioning": "Making the technology you use every day ridiculously easy to understand.",
+        "format": "Faceless, narration-led short explainer. One question and one useful answer, with a tangible example.",
+        "cta": "Optional follow/save or question teaser; ask per video. No keyword-to-DM repo promotion by default.",
+        "review_mode_suggestion": "standard",
+        "allow_high_cost_suggestion": false
+      },
+      "content_strategy": {
+        "recommendation": "Initial topic mix from the earlier channel discussion, adjustable at project time. Stick to everyday technology early on, rather than unrelated science/history/space/conspiracy coverage.",
+        "pillars": [
+          {
+            "niche": "Hidden internet mechanisms",
+            "suggested_share_percent": 35,
+            "examples": [
+              "How Wi-Fi gets data to a phone",
+              "How VPN tunnels work",
+              "How DNS finds a website",
+              "What happens when you send a message"
+            ]
+          },
+          {
+            "niche": "Phones and computers",
+            "suggested_share_percent": 30,
+            "examples": [
+              "How touchscreens detect a finger",
+              "How QR codes are read",
+              "Why SSDs feel fast",
+              "How fingerprint sensors recognize a finger"
+            ]
+          },
+          {
+            "niche": "Everyday electronics",
+            "suggested_share_percent": 20,
+            "examples": [
+              "How wireless charging works",
+              "How noise-canceling headphones work",
+              "How contactless payments transmit information",
+              "How a refrigerator moves heat"
+            ]
+          },
+          {
+            "niche": "AI and emerging technology",
+            "suggested_share_percent": 15,
+            "examples": [
+              "How AI turns text into an answer",
+              "How face recognition maps features",
+              "How recommendation systems choose videos",
+              "How translation models process a sentence"
+            ]
+          }
+        ],
+        "selection_rule": "Choose a familiar technology with a surprising, genuinely explainable mechanism; one topic per short. Keep facts, limitations and exceptions proportionate and accurate; avoid sensational false claims."
+      },
+      "techniques": [
+        "Hook with a relatable question, familiar object or unexpected visualized outcome within the opening 1–3 seconds; no generic intro. Start with what the viewer already knows, then reveal the hidden mechanism.",
+        "Visualize one mechanism at a time using clean original vector or dimensional shapes, direction arrows, traveling particles, paths, light pulses, outline drawings, masks, magnifying highlights, labels and simple motion. Diagram arrows must communicate real direction, not decorative movement.",
+        "Use a continuous visual journey: carry the object, signal, endpoint or device across scenes, pan or zoom into its hidden layer, then return to the real-world result. Plan entry and exit states for each shot.",
+        "Show a diagram or cross-section only when it makes the explanation clearer; use original simplified cutaways or authorized 3D assets for hardware. Label conceptual or not-to-scale views where needed. Prefer inexpensive local 2D/2.5D over fake hyperreal generation. True 3D is optional.",
+        "Avoid jargon wherever possible. Introduce a single necessary term with a plain-language definition and a familiar analogy, clearly separating analogy from actual mechanism. Use narration word timestamps and concise emphasis phrases, not wall-to-wall subtitles unless chosen.",
+        "Choose clean, bold sans typography, strong black/white contrast and one main accent to signal important paths or active states. Keep color semantics consistent; add text or shape labels where color alone cannot distinguish steps. Ask for exact palette and type per video.",
+        "Use actual relevant authorized footage/product photos for real-world context, icons and original graphics for invisible processes, and genuine screen recording only when it helps the explanation. No generic cinematic filler or unrelated stock footage.",
+        "Keep a single master HyperFrames timeline with seek-safe GSAP/frame-state motion. Use D3/SVG/native vector only where appropriate; Three.js or Blender optional for justified rendered plates, Remotion only as an authorized compatible secondary route. Never install additional renderers simply for this preset.",
+        "Wire facts to each sentence with NotebookLM/research.md or authoritative documentation, accurate diagrams, credible source links and date/revision where material. Ask for source/citation gaps; never invent internal workings or fake UI/screenshots.",
+        "Speech-first sound. Use only original/authorized subtle effects or permitted music if the user approves; no copying of reference soundtracks.",
+        "End with an understandable one-sentence takeaway; choose a brief optional follow/save/comments prompt in Grill Me. Do not use repo-star counters, GitHub icon cards, or keyword DM marketing unless explicitly chosen for the content."
+      ],
+      "grill_me": {
+        "policy": "Use only when the current video leaves a choice unresolved. Start with prior defaults as recommendations; examine supplied topic, audio and research first. Ask one concise branching interview and obtain project-specific confirmation. Keep this preset independent from all others; do not reuse project approval or mix styles automatically.",
+        "questions": [
+          {
+            "id": "topic",
+            "ask": "Which everyday technology or mechanism is this video explaining? What should viewers understand by the end?",
+            "when": "Missing or ambiguous",
+            "suggestion": "One familiar technology, one answer"
+          },
+          {
+            "id": "audience",
+            "ask": "Keep global beginner-friendly curious tech viewers or narrow further (students, smartphone users, creators, AI users)?",
+            "when": "A narrower audience materially changes this topic",
+            "suggestion": "General curious users"
+          },
+          {
+            "id": "hook",
+            "ask": "Open with a question, surprising real-life example, or problem-to-solution reveal?",
+            "when": "Hook unresolved",
+            "suggestion": "A relatable question with immediate visual evidence"
+          },
+          {
+            "id": "duration",
+            "ask": "Strict 30 seconds, 30–45 seconds, or another duration matching your voiceover?",
+            "when": "Duration is not provided/obvious",
+            "suggestion": "30–45 seconds; actual audio drives timing"
+          },
+          {
+            "id": "palette",
+            "ask": "Choose black/white with cyan #21CDFD, another accent HEX, light dimensional canvas, or dark premium theme?",
+            "when": "Current-project palette not supplied",
+            "suggestion": "Black/white + one vivid accent"
+          },
+          {
+            "id": "visual_mode",
+            "ask": "Use clean 2D motion diagrams, 2.5D cutaways, selective 3D exploded views, or real footage plus overlays?",
+            "when": "Unresolved asset/visual strategy",
+            "suggestion": "Original semantic 2D/2.5D first; optional 3D only for hardware that benefits"
+          },
+          {
+            "id": "asset_source",
+            "ask": "Use your supplied assets only, authorized real assets plus original diagrams, or original illustrations only? Are local captures or licensed models allowed?",
+            "when": "Current sourcing strategy not provided",
+            "suggestion": "Authorized real context + original explanatory diagrams"
+          },
+          {
+            "id": "language_type",
+            "ask": "English or Tamil narration/captions? Bold key phrases only, concise subtitle lines, or no captions? Any font preference?",
+            "when": "Unresolved",
+            "suggestion": "Simple language, short bold emphasis phrases"
+          },
+          {
+            "id": "accuracy",
+            "ask": "Where useful, should we use a clearly labeled analogy or a more literal process diagram?",
+            "when": "Multiple valid explanations exist",
+            "suggestion": "The literal mechanism simplified, with one labeled analogy if helpful"
+          },
+          {
+            "id": "sound",
+            "ask": "Speech only, subtle original/authorized SFX, or low permitted background music?",
+            "when": "Unresolved",
+            "suggestion": "Speech-first with restrained purposeful SFX"
+          },
+          {
+            "id": "cta",
+            "ask": "End with a follow/save prompt, comment a question, a loop to the opening, or no CTA?",
+            "when": "Unresolved",
+            "suggestion": "Brief takeaway, optional follow for more"
+          },
+          {
+            "id": "review",
+            "ask": "Quick, standard or deep review? Allow expensive 3D/AI plates where justified?",
+            "when": "Unresolved",
+            "suggestion": "Standard, high-cost disabled unless explicitly approved"
+          }
+        ],
+        "answer_mapping": "Use templates/project-grill.example.json. Set style_mode=builtin, style_id=how-things-work, and map confirmed audience, goal, look, pacing, typography, palette, captions, motion, sound, avoid, review_mode and allow_high_cost; record project-specific topic, mechanism, duration, language, visual mode, source strategy, CTA, and fact/diagram source references as extra answers. Approve only with actual user confirmation; save project-local snapshot."
+      },
+      "story_options": {
+        "recommended_35s": [
+          {
+            "range": "0–3s",
+            "intent": "Hook with familiar object or surprising question"
+          },
+          {
+            "range": "3–8s",
+            "intent": "Show what the viewer already sees; establish the real-world system"
+          },
+          {
+            "range": "8–23s",
+            "intent": "Reveal hidden mechanism step by step with traced movement, labels or cutaway"
+          },
+          {
+            "range": "23–30s",
+            "intent": "Show how the mechanism produces the everyday result; resolve the question"
+          },
+          {
+            "range": "30–35s",
+            "intent": "One-sentence takeaway and optional brief CTA or loop"
+          }
+        ],
+        "rule": "Example only. Adapt to actual provided narration and confirmed duration (30–45s suggested), one mechanism per video. Never retime voice without approval."
+      },
+      "layout_suggestions": {
+        "output": "1080×1920 9:16 at 30fps after confirmation, safe margins adjusted for current Reels/Shorts overlay preview",
+        "canvas": "Clean contrast, generous negative space and one clear visual focus, suggested neutral light/dark base and one accent.",
+        "type": "Modern licensed sans; choose strong key-word weight, normal explanatory text; metric-fit, 1–3 lines, avoid tiny labels, keep text away from right/bottom platform controls.",
+        "diagram": "Use labeled paths, distinguish input/output, real process order, consistent arrow and color meaning; crop to a single important layer, then zoom out to reconnect. Use original icons/shapes/labels."
+      },
+      "recipe_mapping": {
+        "hook": [
+          "type.editorial",
+          "type.kinetic",
+          "camera.match_move"
+        ],
+        "mechanism": [
+          "flow.network",
+          "transition.shape_bridge",
+          "tech.feature_morph"
+        ],
+        "zoom_into_system": [
+          "camera.object_follow",
+          "camera.match_move",
+          "transition.reveal"
+        ],
+        "comparison": [
+          "data.comparison"
+        ],
+        "cutaway_optional": [
+          "cinema.depth_plate"
+        ],
+        "result": [
+          "type.kinetic",
+          "camera.match_move",
+          "transition.optical_match"
+        ],
+        "takeaway": [
+          "type.editorial",
+          "type.kinetic"
+        ]
+      },
+      "recipe_selection_rule": "Choose only relevant manifest recipe IDs. For recipe search use family education (or relevant existing family). Optional cinema.depth_plate requires actual high-cost approval and GPU/rights proof; do not require it for every project. Recipe selection does not certify production visuals.",
+      "asset_contract": [
+        "For every factual sentence, track authoritative source/doc/research note, date/version where relevant, exact claim, supporting evidence and caveat. Use NotebookLM for organization if the user chooses; validate its findings against cited original sources.",
+        "For every visual, record source URL/local path, rights/license, attribution, relevant narration span and fallback. User assets or authorized media first; original diagrams for hidden processes. Never use inaccessible reference clips as source footage.",
+        "Represent simplified processes accurately, label conceptual/not-to-scale diagrams and avoid presenting an analogy as literal physical fact. Verify every path, direction and component label against sources.",
+        "Do not invent product behavior, brand claims, logos or screen captures, expose private data, or claim a diagram is official unless supported. Apply original layouts; do not recreate another creator's exact sequence, visuals, wording or music."
+      ],
+      "avoid": [
+        "Copying the reference video exactly, unlicensed assets, unrelated stock footage, false facts, unsupported charts, cutaways that imply false internals, excessive jargon, generic tech montages, unnecessary fake interface, cluttered typography, flashy meaningless transitions, always-on heavy 3D, or importing the GitHub promotion CTA without an explicit change."
+      ],
+      "qc": [
+        "Confirmed style and topic scope; 30–45s target or confirmed exception; preserve narration and check voice-text sync.",
+        "Verify claims, diagram accuracy/direction, source license and attribution, conceptual labels and any caveats. Confirm a single clear question resolves.",
+        "Check start/end focal continuity, actual playback, transitions, safe zones, device readability, color-coded states, no bad frames or missing asset links.",
+        "Use FlowCut v0.5 GPU, motion, local validation and selected review gates. No new runtime installs for this style. Report actual render verification only after rendering."
+      ]
+    }
+  ]
+}

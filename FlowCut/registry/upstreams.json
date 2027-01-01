@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "note": "Source URLs documented. Verify Git checkout/installed runtime on target before pinning; optional entries are not installed by default.",
+  "entries": [
+    {
+      "id": "grill-me",
+      "repository": "https://github.com/mattpocock/skills",
+      "stage": "onboarding",
+      "docs": [
+        "skills/productivity/grill-me/SKILL.md",
+        "skills/productivity/grilling/SKILL.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add mattpocock/skills"
+    },
+    {
+      "id": "egm",
+      "repository": "https://github.com/google/elephant-goldfish-model",
+      "stage": "verification",
+      "docs": [
+        "README.md",
+        "skills/egm-review/SKILL.md",
+        "skills/egm-review-loop/SKILL.md"
+      ],
+      "kind": "plugin",
+      "install": "agy plugin install https://github.com/google/elephant-goldfish-model"
+    },
+    {
+      "id": "hyperframes",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "stage": "production",
+      "docs": [
+        "README.md",
+        "skills/hyperframes/SKILL.md",
+        "docs/packages/cli.mdx"
+      ],
+      "kind": "skill",
+      "install": "npx skills add heygen-com/hyperframes"
+    },
+    {
+      "id": "ytb-edit-kit",
+      "repository": "https://github.com/Mohcen56/ytb-edit-kit",
+      "stage": "production",
+      "docs": [
+        "README.md",
+        "GEMINI.md"
+      ],
+      "kind": "repo",
+      "install": "Read the checked-out README and use its documented installation only."
+    },
+    {
+      "id": "ytb-research-skills",
+      "repository": "https://github.com/Mohcen56/ytb-research-skills",
+      "stage": "research",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "repo",
+      "install": "Read the checked-out README and use its documented installation only."
+    },
+    {
+      "id": "gsap",
+      "repository": "https://github.com/greensock/gsap-skills",
+      "stage": "motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add greensock/gsap-skills"
+    },
+    {
+      "id": "taste",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "stage": "direction",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend"
+    },
+    {
+      "id": "shadcn",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "stage": "interface",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add shadcn-ui/ui"
+    },
+    {
+      "id": "react-bits",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "stage": "motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "library",
+      "install": "Read the checked-out README and use its documented installation only."
+    },
+    {
+      "id": "magic-ui",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "stage": "motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add magicuidesign/magicui"
+    },
+    {
+      "id": "remotion",
+      "repository": "https://github.com/remotion-dev/skills",
+      "stage": "motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add remotion-dev/skills"
+    },
+    {
+      "id": "motion-canvas",
+      "repository": "https://github.com/motion-canvas/motion-canvas",
+      "stage": "motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "library",
+      "install": "Read the checked-out README and use its documented installation only."
+    },
+    {
+      "id": "animejs",
+      "repository": "https://github.com/juliangarnier/anime",
+      "stage": "motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "library",
+      "install": "Read the checked-out README and use its documented installation only."
+    },
+    {
+      "id": "video-talkcraft",
+      "repository": "https://github.com/Vincentwei1021/video-talkcraft",
+      "stage": "direction",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add Vincentwei1021/video-talkcraft"
+    },
+    {
+      "id": "video-shotcraft",
+      "repository": "https://github.com/Vincentwei1021/video-shotcraft",
+      "stage": "direction",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "skill",
+      "install": "npx skills add Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "earshot",
+      "repository": "https://github.com/Leonxlnx/earshot",
+      "stage": "audio",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "optional_cpu_disabled",
+      "install": "Read the checked-out README and use its documented installation only."
+    },
+    {
+      "id": "roughjs",
+      "repository": "https://github.com/rough-stuff/rough",
+      "stage": "advanced-motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "optional_library",
+      "install": "Read upstream documentation; install only if needed, validate frame-seeking/disabling timers and actual GPU support. Do not auto-execute asset scripts."
+    },
+    {
+      "id": "tsparticles",
+      "repository": "https://github.com/tsparticles/tsparticles",
+      "stage": "advanced-motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "optional_library",
+      "install": "Read upstream documentation; install only if needed, validate frame-seeking/disabling timers and actual GPU support. Do not auto-execute asset scripts."
+    },
+    {
+      "id": "lottie-web",
+      "repository": "https://github.com/airbnb/lottie-web",
+      "stage": "advanced-motion",
+      "docs": [
+        "README.md",
+        "LICENSE.md"
+      ],
+      "kind": "optional_library",
+      "install": "Read upstream documentation; install only if needed, validate frame-seeking/disabling timers and actual GPU support. Do not auto-execute asset scripts."
+    },
+    {
+      "id": "threejs",
+      "repository": "https://github.com/mrdoob/three.js",
+      "stage": "optional-motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "optional_library",
+      "install": "Use the official release/docs and pinned version only for a specifically approved scene; no clone/install by default."
+    },
+    {
+      "id": "d3geo",
+      "repository": "https://github.com/d3/d3-geo",
+      "stage": "optional-motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "optional_library",
+      "install": "Use the official release/docs and pinned version only for a specifically approved scene; no clone/install by default."
+    },
+    {
+      "id": "blender",
+      "repository": "https://github.com/blender/blender",
+      "stage": "optional-motion",
+      "docs": [
+        "README.md"
+      ],
+      "kind": "optional_library",
+      "install": "Use the official release/docs and pinned version only for a specifically approved scene; no clone/install by default."
+    }
+  ]
+}

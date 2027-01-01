@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "id": "github-clean-product",
+  "name": "GitHub Clean Product — 30s",
+  "family": "tech",
+  "status": "observed",
+  "description": "Original, reference-informed premium dimensional product editorial for general tech viewers discovering useful free GitHub tools. Thirty-second vertical reels, one clear benefit per visual, real product proof, sparse high-contrast typography, tactile cards, clear identity and a keyword-to-DM CTA. Run a fresh Project Grill Me before each video; colors and media strategy are not permanently fixed.",
+  "references": [
+    {
+      "url": "user-clip:44965.mp4",
+      "access": "full",
+      "observations": [
+        "58.153 s, 720×1280, 30 fps; 117 chronological samples at roughly 0.5s intervals plus a sparse high-resolution overview.",
+        "0–4.5s: oversized headline, colored block, app icons and platform association; orbit-like logo arrangement with dotted connector and animated star-total counter.",
+        "5–12s: brief chapter number, bold repo name, raised logo token; zoom/pan inside product visuals; illustrated install action; count-up social proof.",
+        "12.5–18s: chapter reset, abstract text card with crossing-out stroke, then dashboard visual with staggered feature rows.",
+        "18.5–25s: logo-centered branching integration diagram connects three destinations; subsequent screenshot-like conversation evidence inside a raised card.",
+        "25.5–33s: chapter, floating input tags and dashed containment boundary, then labeled comparison bars and numbers with visible test qualification.",
+        "33.5–37.5s: model-size reduction diagram followed by app view; visual scale change illustrates benefit.",
+        "38–43s: password placeholder, vault metaphor, typed masked dots and dark product interface; no actual secret values shown.",
+        "43.5–51.5s: chapter, workflow diagram, settings views, local-model feature highlighted through controlled cropping and phrase reveals.",
+        "52–58s: assembled logo recap, free-cost claim, platform tag; bookmark and comment field with typed keyword.",
+        "Global: light neutral gradient/vignette, black/gray high-contrast type, brand-specific accent colors, rounded raised tiles, bevels/offset thickness, down-right soft shadows, restrained blur/scale transitions, selective large bold words resolving from gray."
+      ],
+      "limitations": "Entire duration accessible and sampled visually every ~0.5 s (not all ~1,745 individual source frames); timing boundaries are estimates. Audio track present; soundtrack/voice/SFX not auditioned, thus no audio identity, BPM or precise narration alignment claimed. Fonts, colors, source asset provenance, benchmark and repository statements are not independently verified. Reference is for style study only."
+    }
+  ],
+  "reference_sha256": "6336d942ab6cb79f22dd38213a98ad8eecd68251196100d7806b632e7967f180",
+  "preview_evidence": "Observed uploaded clip: 117 dense timeline samples (0–58 s) and 12 full-resolution overview samples, plus metadata. See style-profiles/notes/github-clean-product.md for timestamped evidence and implementation. No new reel preview yet; qualify actual project render before release.",
+  "defaults": {
+    "audience": "General tech users seeking useful free tools, not developer-only tutorials",
+    "aspect": "9:16",
+    "duration_seconds": 30,
+    "output_suggestion": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "cta": "Comment KEYWORD and I'll DM the repo link",
+    "source_preference": "Ask in Project Grill Me; propose genuine repo-provided or authorized product demonstrations first",
+    "palette": "Ask in Project Grill Me; reference-inspired light neutral canvas is a recommendation, not a permanent brand constraint",
+    "review_mode_suggestion": "standard",
+    "allow_high_cost_suggestion": false
+  },
+  "techniques": [
+    "Use one focus per narration beat. Start with a concrete problem solved, output, or benefit within 1–2 seconds; never lead with irrelevant stock imagery.",
+    "Use a coherent dimensional product-editorial visual language: controlled neutral canvas, rounded raised surface, slim visible rim/thickness, contact shadow + soft cast shadow, optional mild perspective, one consistent light direction. Apply an original layout, not a replica of the reference composition.",
+    "Compose real screenshots, captured demo video or official authorized GIFs inside clean original framing. Preserve true screen content and aspect. Pan/zoom within masked card to keep key feature readable; move pointer only to actual target. Use repo logo with permission and correct identity.",
+    "Use stylized dimensional repo tokens as continuity anchors: small badge on proof card or feature diagram. For multi-repo lists use a brief distinct chapter cue only if useful; for one repo use a direct reveal rather than numbering.",
+    "Show real output first; then explain feature with visual metaphors, semantic icon clusters, drawn connectors, workflow diagrams, interactive-look controls and before/after bars only as justified. Generic illustrative controls must not be mistaken for actual product UI.",
+    "Use original per-word or phrase reveals guided by measured narration timestamps; regular sans supporting words with semibold/bold key claims, brief gray-to-ink fade and tiny vertical translation. Maintain stable line wrapping, 1–3 short lines and mobile readability. No full transcript forced on screen.",
+    "Use true, timestamped repository stars, free/open-source qualification, licenses and documented benchmark assumptions. Count-up animations resolve exactly to verified values; never copy reference claims or make unsupported rankings.",
+    "Maintain scene continuity by shared position/scale, card-bound content pans, soft short defocus transitions only between meaningful beats, clean holds and matched camera movement. Avoid flashy or random motion.",
+    "End with original comment field or message-style motif and exact keyword selected in Grill Me. Say that the creator will DM the repo link; do not claim automated DMs exist unless configured.",
+    "Audio-led editing: supplied narration is authoritative. Add restrained original/authorized SFX for purposeful clicks, taps, soft movements and counter accents if approved. Use permitted music only if approved; do not identify or recreate reference soundtrack.",
+    "Use existing HyperFrames master timeline and seek-safe GSAP/frame-state recipes, not a new runtime. Compose shadows, bevel, masks, and original typography locally; no AI plates unless needed and confirmed.",
+    "Use repo URL/official docs, README/demo, releases, license, official media kit, authorized captures and user assets as fact and media sources. Never use reference video as footage, scrape inaccessible assets or expose credentials; label abstract illustrations when necessary."
+  ],
+  "avoid": [
+    "Exact copying of reference scene order, text, distinctive branded composition, graphics, or music; exact imitation of proprietary app UI; use authentic permitted screenshots/recordings instead.",
+    "Fake screenshots, AI-generated lookalike demos, irrelevant generic B-roll, fake feature claims, fabricated star counts, unlicensed logos/footage, actual passwords/API keys.",
+    "Too much code, jargon, tutorial steps or a long technical preamble for general viewers; use plain benefit-led narration and actual visible result.",
+    "Decorative filler, clutter, hard-to-read tiny product labels, oversaturated glow, floating random icons, heavy parallax, excessive bounce or long transitions.",
+    "Changing shared runtime, global preferences, other profiles, current projects, or audio length without approval."
+  ],
+  "grill_me": {
+    "policy": "Ask these at project time only when unresolved. Never hard-code a palette or asset method. Reuse the confirmed audience/duration/CTA defaults unless user overrides; do not re-ask known facts. Inspect supplied repo links, audio and research first; ask decisions rather than fetching facts from the user. Recommend a specific answer for each question, offer alternatives, then summarize and obtain actual per-video confirmation via approve-project. Preserve answers as job-specific fields.",
+    "questions": [
+      {
+        "id": "repo_scope",
+        "ask": "Which repo(s) or category should this reel cover? One repo with proof or a short roundup?",
+        "when": "Missing or ambiguous repo count / URL",
+        "suggestion": "One repo for 30 seconds, or up to 3 only if enough demonstration time"
+      },
+      {
+        "id": "hook",
+        "ask": "What do we lead with: money/time saved, a remarkable outcome, pain point, or a verified comparison?",
+        "when": "Unclear",
+        "suggestion": "Strongest visible outcome in first 1–2 sec"
+      },
+      {
+        "id": "palette",
+        "ask": "Which color identity for this reel: white/soft gray with repo accent, FlowCut custom accent, or dark premium? If custom, which HEX?",
+        "when": "Always if no current-project palette was given",
+        "suggestion": "Light dimensional neutral background with repository accent"
+      },
+      {
+        "id": "type",
+        "ask": "Which typography and language: tight bold geometric sans, another approved font, English/Tamil, minimal key phrases or full captions?",
+        "when": "Unresolved",
+        "suggestion": "Narration language; short kinetic phrases"
+      },
+      {
+        "id": "asset_mode",
+        "ask": "Which media sourcing mode: real repo assets only; real assets first plus original explanatory graphics; or user-supplied assets only? Is a local demo recording allowed if needed?",
+        "when": "Always if no current-project asset choice given",
+        "suggestion": "Real authorized repository demos first, original explanatory graphics for gaps"
+      },
+      {
+        "id": "proof",
+        "ask": "Which verified proof should lead: real demo, screenshot, measured metric, feature flow, or comparison?",
+        "when": "Multiple valid choices",
+        "suggestion": "Real outcome/demo; use stars only if relevant"
+      },
+      {
+        "id": "pacing",
+        "ask": "Keep smooth premium pacing or faster punchy edits? Is 30s strict or flexible if supplied voice is longer?",
+        "when": "Unresolved",
+        "suggestion": "Smooth but concise, narration-driven 30s; request revised voiceover if needed"
+      },
+      {
+        "id": "sound",
+        "ask": "Use speech only, subtle original/authorized SFX, or low permitted music too?",
+        "when": "Unresolved",
+        "suggestion": "Speech-first; restrained SFX"
+      },
+      {
+        "id": "cta",
+        "ask": "What comment keyword should trigger your DM? Are you manually sending links or have a real automation configured?",
+        "when": "Keyword / delivery unclear",
+        "suggestion": "Short relevant keyword and creator-managed DM"
+      },
+      {
+        "id": "review",
+        "ask": "Quick, standard or deep review? Any expensive generation allowed?",
+        "when": "Unresolved",
+        "suggestion": "Standard, high-cost scenes disabled"
+      }
+    ],
+    "answer_mapping": "Map choices to templates/project-grill.example.json audience, goal, look, pacing, typography, palette, captions, motion, sound, avoid, style_mode=saved, style_id=github-clean-product, review_mode, allow_high_cost, reference_observations and fallback_reason. Preserve extra project-specific repo URLs, duration, asset mode, hook, proof, CTA keyword and delivery in the answers JSON; snapshot is project-local."
+  },
+  "layout_suggestions": {
+    "canvas": "1080x1920, 30 fps after project confirmation; normally 900 frames at 30s if audio fits",
+    "safe_zone": "Suggested x=80–920, y=180–1510 for essential copy; adjust for actual Instagram overlay preview, allowing a wider right margin and bottom CTA clearance.",
+    "background": "Light neutral soft radial gradient, e.g. #F3F4F3 to #E1E3E2, if selected; dark variant must maintain readability.",
+    "text": "Approx 48–76px body phrases, 75–128px hook, 110–160px hero metrics at 1080 wide; use font metrics, not rigid values. Inter/Manrope or approved similar licensed sans, 400–500 supporting, 700–800 key; exact reference font unknown.",
+    "cards": "Use clean 80–90% width product frames where readable, adjustable content crop, 18–34 px corner radius, subtle 3–12px thickness, one soft right-down shadow. Avoid heavy 3D render."
+  },
+  "recipe_mapping": {
+    "hook": [
+      "type.editorial",
+      "type.kinetic",
+      "data.comparison"
+    ],
+    "logo_identity": [
+      "tech.feature_morph",
+      "camera.match_move"
+    ],
+    "actual_demo": [
+      "tech.screen_demo",
+      "camera.object_follow"
+    ],
+    "diagram": [
+      "flow.network",
+      "transition.shape_bridge"
+    ],
+    "comparison": [
+      "data.comparison",
+      "type.kinetic"
+    ],
+    "recap": [
+      "type.editorial",
+      "camera.match_move"
+    ],
+    "cta": [
+      "type.kinetic",
+      "transition.reveal"
+    ],
+    "cuts": [
+      "transition.optical_match",
+      "transition.reveal"
+    ]
+  },
+  "timeline_suggestions": {
+    "single_repo": [
+      {
+        "range": "0–2s",
+        "intent": "Hook with real outcome or problem and one bold phrase"
+      },
+      {
+        "range": "2–5s",
+        "intent": "Reveal repo identity and plain-language benefit"
+      },
+      {
+        "range": "5–13s",
+        "intent": "Show actual demonstration; guided crop/pan or capture"
+      },
+      {
+        "range": "13–21s",
+        "intent": "Show two meaningful features or visual metaphor with proof"
+      },
+      {
+        "range": "21–26s",
+        "intent": "Recap verified value, free qualifier or proof if supported"
+      },
+      {
+        "range": "26–30s",
+        "intent": "Original keyword CTA and hold long enough to read"
+      }
+    ],
+    "roundup": [
+      {
+        "range": "0–3s",
+        "intent": "Benefit-led roundup hook"
+      },
+      {
+        "range": "3–25s",
+        "intent": "2–3 repo showcases as actual audio allows; each with identity, outcome, supporting visual"
+      },
+      {
+        "range": "25–30s",
+        "intent": "Recap and keyword CTA"
+      }
+    ],
+    "rule": "Illustrative intervals, never force mismatched voiceover or use original reference sequence; apply actual word timestamps and shorten scope rather than rushing."
+  },
+  "asset_contract": [
+    "For each claim record source URL, date checked, repo owner/name and release/commit if relevant, exact evidence and qualification.",
+    "For each asset record asset ID, source URL/local path, type, timestamp/crop, permission/license, attribution requirement, claim/voiceover span and fallback.",
+    "Prefer authorized actual demo clips/GIFs/screenshots or capture user-approved live product using sample data; avoid exposing real secrets. Do not run untrusted repository code blindly.",
+    "When a claim is unverified or demonstration unavailable, omit the claim, use an accurate clearly conceptual original diagram, or ask for supplied footage; never invent an actual product feature.",
+    "Keep UI inside original editorial frame; do not redraw existing proprietary interface as a fake demo. Do not blur public legitimate product assets unnecessarily; redact credentials, personal details and secrets."
+  ],
+  "qc": [
+    "30s target and confirmed aspect/FPS; voiceover preserved; no rushed cutoffs.",
+    "Check actual playback and entry/exit frames; inspect typography bounds/safe zone, readable cards, real visual proof, clip timing, color/lighting continuity, count-up final value, CTA keyword and narration sync.",
+    "Verify repo links, stars/time-sensitive claims and license/usage evidence. Review actual screen capture for sensitive data.",
+    "Use same v0.5 approval, motion, GPU and review gates; no new tool installs or independent agents unless selected by existing workflow. Record limitations and do not mark production-ready without actual render."
+  ],
+  "recipe_selection_rule": "Choose only the relevant recipe(s) in each group; data.comparison needs sourced data, and cuts need a motivated transition. Do not apply every listed recipe to every shot."
+}

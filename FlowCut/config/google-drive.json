@@ -1,0 +1,8 @@
+{
+  "folder_url": "",
+  "mode": "disabled",
+  "local_folder": "asset-library/drive-cache",
+  "rclone_remote": "",
+  "read_only": true,
+  "authorized_assets_only": true
+}

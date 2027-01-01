@@ -1,0 +1,1 @@
+{"agent_run_id":"REPLACE_WITH_REAL_FRESH_AGENT_ID","fresh_context":true,"verdict":"fail","video_sha256":"REPLACE","log_sha256":"REPLACE","telemetry_sha256":"REPLACE","browser_gpu_evidence":"Inspect actual renderer's hardware diagnostics; standalone WebGL check alone is insufficient.","nvenc_evidence":"Inspect actual render logs and telemetry; not simply flags."}

@@ -1,0 +1,40 @@
+{
+  "source_id": "poly-brushed_concrete",
+  "version": "1k",
+  "items": [
+    {
+      "id": "r-149a565453d535640574e3e11d542128",
+      "source_id": "poly-brushed_concrete",
+      "name": "brushed_concrete-1k",
+      "kind": "texture",
+      "path": "files/brushed_concrete-1k.jpg",
+      "sha256": "4054ed6eb65cd063356ffb4a88706b7d7b78c5435051c48bf0ee64290f04bc8c",
+      "size": 847278,
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/brushed_concrete",
+      "creator": "Poly Haven",
+      "tags": [
+        "brushed",
+        "concrete",
+        "dirty",
+        "discolored",
+        "floor",
+        "ground",
+        "made",
+        "man",
+        "plaster",
+        "rough",
+        "stained",
+        "weathered"
+      ],
+      "license_file": "LICENSE.txt",
+      "member": null,
+      "status": "candidate",
+      "license_sha256": "90e981791f6e2833b1eeb5c8e956ae7a30303cfc506fded903c765ee8138824a",
+      "provider_md5": "731d450cd11906e926adeb2d5caa29f9",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_diff_1k.jpg"
+    }
+  ],
+  "time": "2026-12-30T21:12:50.101356+00:00"
+}

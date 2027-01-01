@@ -1,0 +1,626 @@
+[
+  {
+    "id": "commons",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "commons.wikimedia.org"
+      }
+    ]
+  },
+  {
+    "id": "ambientcg",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "ambientcg.com"
+      }
+    ]
+  },
+  {
+    "id": "ambientcg-paper",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "ambientcg.com"
+      }
+    ]
+  },
+  {
+    "id": "ambientcg-tiles",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "ambientcg.com"
+      }
+    ]
+  },
+  {
+    "id": "share-textures",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "www.sharetextures.com"
+      }
+    ]
+  },
+  {
+    "id": "textures-com",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "www.textures.com"
+      }
+    ]
+  },
+  {
+    "id": "architextures",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "architextures.org"
+      }
+    ]
+  },
+  {
+    "id": "poly-haven-hdri",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "polyhaven.com"
+      }
+    ]
+  },
+  {
+    "id": "poly-haven-models",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "polyhaven.com"
+      }
+    ]
+  },
+  {
+    "id": "pexels-video",
+    "checks": [
+      {
+        "kind": "source",
+        "status": "not-confirmed",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "id": "pexels-photo",
+    "checks": [
+      {
+        "kind": "source",
+        "status": "not-confirmed",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "id": "pixabay-video",
+    "checks": [
+      {
+        "kind": "source",
+        "status": "not-confirmed",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "id": "pixabay-illustration",
+    "checks": [
+      {
+        "kind": "source",
+        "status": "not-confirmed",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "id": "pixabay-sfx",
+    "checks": [
+      {
+        "kind": "source",
+        "status": "not-confirmed",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-video",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-effect",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-sfx",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-whoosh",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-impact",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-riser",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-pop",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "mixkit-typing",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "mixkit.co"
+      }
+    ]
+  },
+  {
+    "id": "anfx",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "anfx.co"
+      }
+    ]
+  },
+  {
+    "id": "actionvfx",
+    "checks": [
+      {
+        "kind": "source",
+        "status": "not-confirmed",
+        "reason": "HTTP Error 429: Too Many Requests"
+      }
+    ]
+  },
+  {
+    "id": "productioncrate",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "www.productioncrate.com"
+      }
+    ]
+  },
+  {
+    "id": "filmlooks-grain",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "filmlooks.com"
+      }
+    ]
+  },
+  {
+    "id": "filmlooks-dust",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "shop.filmlooks.com"
+      }
+    ]
+  },
+  {
+    "id": "glitch-love",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "studioglitch.gumroad.com"
+      }
+    ]
+  },
+  {
+    "id": "daedal",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "daedal.art"
+      }
+    ]
+  },
+  {
+    "id": "sonniss",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "sonniss.com"
+      }
+    ]
+  },
+  {
+    "id": "sonniss-2026",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "gdc.sonniss.com"
+      }
+    ]
+  },
+  {
+    "id": "zapsplat",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "www.zapsplat.com"
+      }
+    ]
+  },
+  {
+    "id": "kenney-impact",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "kenney.nl"
+      }
+    ]
+  },
+  {
+    "id": "kenney-interface",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "kenney.nl"
+      }
+    ]
+  },
+  {
+    "id": "soundcn",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "motion-sfx",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "iconoir",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "fluent-icons",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "feather",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "radix",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "phosphor",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "material-icons",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "simple-icons",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "undraw",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "undraw.co"
+      }
+    ]
+  },
+  {
+    "id": "natural-earth",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "roughjs",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "tsparticles",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "lottie-web",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "gsap-skills",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "hyperframes",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "motion-canvas",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "shadcn",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "react-bits",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "magic-ui",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "taste",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      }
+    ]
+  },
+  {
+    "id": "pablo-drive",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "pabloqcontent.gumroad.com"
+      }
+    ]
+  },
+  {
+    "id": "drive-zfootage-magenta",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "zfootage.com"
+      },
+      {
+        "kind": "drive_url",
+        "status": 200,
+        "final_host": "accounts.google.com",
+        "note": "Redirected to Google sign-in; not confirmed publicly downloadable."
+      }
+    ]
+  },
+  {
+    "id": "drive-zfootage-red-blue",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "zfootage.com"
+      },
+      {
+        "kind": "drive_url",
+        "status": 200,
+        "final_host": "accounts.google.com",
+        "note": "Redirected to Google sign-in; not confirmed publicly downloadable."
+      }
+    ]
+  },
+  {
+    "id": "drive-zfootage-bubbles",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "zfootage.com"
+      },
+      {
+        "kind": "drive_url",
+        "status": 200,
+        "final_host": "accounts.google.com",
+        "note": "Redirected to Google sign-in; not confirmed publicly downloadable."
+      }
+    ]
+  },
+  {
+    "id": "drive-vitruvian",
+    "checks": [
+      {
+        "kind": "source",
+        "status": 200,
+        "final_host": "github.com"
+      },
+      {
+        "kind": "drive_url",
+        "status": 200,
+        "final_host": "drive.google.com",
+        "note": "Original link returned 404; creator-listed mirror endpoint 200. Archive not examined."
+      }
+    ]
+  }
+]

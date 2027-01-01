@@ -1,0 +1,21 @@
+----------------------------------------------------------------------
+Ran 88 tests in 24.232s
+
+OK
+PASS: 17 local recipes, 1,530 sequential samples, 136 out-of-order seeks, all role values and compact GSAP timeline adapters. No actual renderer/GPU invoked.
+PASS: direct role-state application to a DOM-like test object.
+{
+  "passed": true,
+  "recipes": 20,
+  "local_helpers": 17,
+  "optional_upstream": 3,
+  "errors": []
+}
+{
+  "passed": true,
+  "catalogue_records": 1109,
+  "pinned_packs": 45,
+  "starter_assets_verified": 2732,
+  "errors": [],
+  "credit": "Powered by Poly Haven (https://polyhaven.com)"
+}

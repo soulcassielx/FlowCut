@@ -1,0 +1,9 @@
+{
+  "phase":"preview",
+  "review_mode":"standard",
+  "verdict":"fail",
+  "hashes":{},
+  "editor_check":{"verdict":"fail","domains":["creative","visual","motion","audio","technical","rights"],"evidence_checked":[],"summary":"","findings":[],"playback_checked":false,"browser_gpu_evidence":"","nvenc_evidence":""},
+  "reviewers":[],
+  "findings":[]
+}

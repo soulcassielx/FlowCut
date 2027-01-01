@@ -1,0 +1,32 @@
+{
+  "time": "2026-12-30T15:57:39.602327+00:00",
+  "deep": false,
+  "passed": false,
+  "checks": {
+    "nvidia_smi": {
+      "pass": false,
+      "detail": "[Errno 2] No such file or directory: 'nvidia-smi'"
+    },
+    "torch_cuda": {
+      "pass": false,
+      "detail": "No module named 'torch'"
+    },
+    "nvenc": {
+      "pass": false,
+      "detail": "ffmpeg exited 255: [h264_nvenc @ 0x561a17ffc0c0] Cannot load libcuda.so.1\n[vost#0:0/h264_nvenc @ 0x561a18005600] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.\n[vf#0:0 @ 0x561a18020580] Error sending frames to consumers: Operation not permitted\n[vf#0:0 @ 0x561a18020580] Task finished with error code: -1 (Operation not permitted)\n[vf#0:0 @ 0x561a18020580] Terminating thread with return code -1 (Operation not permitted)\n[vost#0:0/h264_nvenc @ 0x561a18005600] Could not open encoder before EOF\n[vost#0:0/h264_nvenc @ 0x561a18005600] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/h264_nvenc @ 0x561a18005600] Terminating thread with return code -22 (Invalid argument)\n[out#0/mp4 @ 0x561a18004d80] Nothing was written into output file, because at least one of its streams received no packets.\n"
+    },
+    "nvdec": {
+      "pass": false,
+      "detail": "ffmpeg exited 255: [h264_nvenc @ 0x55d5267cc0c0] Cannot load libcuda.so.1\n[vost#0:0/h264_nvenc @ 0x55d5267d5600] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.\n[vf#0:0 @ 0x55d5267f0580] Error sending frames to consumers: Operation not permitted\n[vf#0:0 @ 0x55d5267f0580] Task finished with error code: -1 (Operation not permitted)\n[vf#0:0 @ 0x55d5267f0580] Terminating thread with return code -1 (Operation not permitted)\n[vost#0:0/h264_nvenc @ 0x55d5267d5600] Could not open encoder before EOF\n[vost#0:0/h264_nvenc @ 0x55d5267d5600] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/h264_nvenc @ 0x55d5267d5600] Terminating thread with return code -22 (Invalid argument)\n[out#0/mp4 @ 0x55d5267d4d80] Nothing was written into output file, because at least one of its streams received no packets.\n"
+    },
+    "ctranslate2_cuda": {
+      "pass": false,
+      "detail": "No module named 'ctranslate2'"
+    },
+    "browser_webgl": {
+      "pass": false,
+      "detail": "node exited 1: node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nError [ERR_MODULE_NOT_FOUND]: Cannot find package 'playwright' imported from /workspace/scratch/d9c86b3f56af/FlowCut/scripts/gpu-browser.mjs\nDid you mean to import \"playwright/index.js\"?\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:331:9)\n    at packageResolve (node:internal/modules/esm/resolve:784:25)\n    at moduleResolve (node:internal/modules/esm/resolve:873:18)\n    at defaultResolve (node:internal/modules/esm/resolve:1006:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)\n    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)\n    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)\n    at #resolve (node:internal/modules/esm/loader:687:17)\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)\n    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33) {\n  code: 'ERR_MODULE_NOT_FOUND'\n}\n\nNode.js v24.24.0\n"
+    }
+  }
+}
+doctor_exit=1

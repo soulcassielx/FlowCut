@@ -1,0 +1,1 @@
+HTTPS HEAD to https://commons.wikimedia.org/ completed (HTTP 301 to /wiki/Main_Page; exit 0). No API request or media downloaded; collection requires operator_contact in target configuration.

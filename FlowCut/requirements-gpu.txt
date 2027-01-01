@@ -1,0 +1,5 @@
+# Resolve in a newly created versioned shared runtime only. Actual exact versions are recorded in python-freeze.txt. Install CUDA PyTorch via official selector; see scripts/setup-windows.ps1.
+faster-whisper>=1.2,<2
+transformers>=4.51,<5
+numpy>=1.26,<3
+Pillow>=10,<13

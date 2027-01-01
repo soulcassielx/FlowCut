@@ -1,0 +1,503 @@
+{
+  "schema": 1,
+  "version": "0.5.0",
+  "local_component": "components/motion.mjs",
+  "component_sha256": "2e2df5f836757ce0b0d55f05b322a415dbef312e9874de64a5ab7c23f0170a3e",
+  "license": "Original FlowCut helper; third-party sources are documentation, not copied code. Review actual upstream licenses before use.",
+  "recipes": [
+    {
+      "id": "doc.parallax",
+      "name": "Photo depth",
+      "styles": [
+        "documentary",
+        "business",
+        "cinematic"
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/discovery.md",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "background",
+        "foreground",
+        "caption"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Layer approved photo cutouts; keep foreground and background motion subtle.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "doc.archive_reveal",
+      "name": "Archive or document reveal",
+      "styles": [
+        "documentary",
+        "business"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/DrawSVGPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "paper",
+        "highlight"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Use sourced documents and draw only a relevant highlight.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "doc.timeline",
+      "name": "Historical timeline",
+      "styles": [
+        "documentary",
+        "business",
+        "education"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/DrawSVGPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "line",
+        "marker",
+        "label"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Accurate dates and chronological visual hierarchy.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "doc.evidence_board",
+      "name": "Evidence connections",
+      "styles": [
+        "documentary",
+        "business",
+        "education"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/DrawSVGPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "card",
+        "link",
+        "detail"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Connect only substantiated relationships.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "map.route",
+      "name": "Route reveal",
+      "styles": [
+        "documentary",
+        "education",
+        "cinematic"
+      ],
+      "source_url": "https://d3js.org/d3-geo/path",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "route",
+        "camera",
+        "label"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Create actual geography first; use a precomputed SVG route with pathLength 1.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "map.region_focus",
+      "name": "Map zoom and region focus",
+      "styles": [
+        "documentary",
+        "education",
+        "cinematic"
+      ],
+      "source_url": "https://d3js.org/d3-geo",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "map",
+        "region",
+        "label"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Use geographically accurate, sourced shape data.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "data.comparison",
+      "name": "Data chart",
+      "styles": [
+        "business",
+        "tech",
+        "education",
+        "documentary"
+      ],
+      "source_url": "https://www.remotion.dev/docs/interpolate",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "bar",
+        "value",
+        "axis"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Real values and truthful baseline; labels stay readable.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "flow.network",
+      "name": "Drawing and network motion",
+      "styles": [
+        "tech",
+        "education",
+        "documentary"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/MotionPathPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "nodes",
+        "path",
+        "pulse"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Connect real process nodes; author path geometry.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "type.kinetic",
+      "name": "Kinetic typography",
+      "styles": [
+        "short-form",
+        "tech",
+        "minimal"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "text",
+        "accent"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Animate words/graphemes without breaking Tamil shaping.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "type.editorial",
+      "name": "Editorial titles",
+      "styles": [
+        "documentary",
+        "business",
+        "minimal",
+        "education"
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes/blob/main/docs/guides/gsap-animation.mdx",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "title",
+        "subhead"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Maintain readable sizes and hold long enough.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "tech.screen_demo",
+      "name": "Product screenshot focus",
+      "styles": [
+        "tech",
+        "business",
+        "short-form"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/Flip/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "screen",
+        "highlight",
+        "callout"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Use authorized screenshots; focus the real feature.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "tech.feature_morph",
+      "name": "Feature icon bridge",
+      "styles": [
+        "tech",
+        "short-form",
+        "education"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "source",
+        "target"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Local helper cross-matches positions and fades. For true shape morph use verified upstream MorphSVG.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "camera.match_move",
+      "name": "Camera match move",
+      "styles": [
+        "documentary",
+        "business",
+        "tech",
+        "cinematic",
+        "minimal",
+        "education",
+        "short-form"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/Flip/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "camera"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Compose both sides around the shared anchor.",
+      "fallback": "transition.optical_match",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "camera.object_follow",
+      "name": "Object-follow camera",
+      "styles": [
+        "documentary",
+        "tech",
+        "cinematic",
+        "education"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/MotionPathPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "camera",
+        "object"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Keep movement direction consistent; use true curved path upstream if needed.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "transition.shape_bridge",
+      "name": "Shape continuity",
+      "styles": [
+        "documentary",
+        "business",
+        "tech",
+        "education",
+        "minimal",
+        "short-form"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "shape",
+        "next"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Carry a meaningful shared shape; use upstream morph for actual path interpolation.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "transition.reveal",
+      "name": "Motivated mask reveal",
+      "styles": [
+        "documentary",
+        "business",
+        "tech",
+        "education",
+        "cinematic",
+        "minimal",
+        "short-form"
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/discovery.md",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "next",
+        "edge"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Reveal through a real scene edge; no generic whip.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "transition.optical_match",
+      "name": "Optical match cut",
+      "styles": [
+        "documentary",
+        "business",
+        "tech",
+        "education",
+        "cinematic",
+        "minimal",
+        "short-form"
+      ],
+      "source_url": "https://gsap.com/docs/v3/Plugins/Flip/",
+      "status": "local-helper",
+      "cost": "low",
+      "roles": [
+        "old",
+        "next"
+      ],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Match visual placement and subject across cuts.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "cinema.depth_plate",
+      "name": "3D camera plate",
+      "styles": [
+        "cinematic",
+        "documentary",
+        "tech"
+      ],
+      "source_url": "https://threejs.org/examples/",
+      "status": "optional-upstream",
+      "cost": "high",
+      "roles": [],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Optional original GPU-rendered plate; actual source/seek/hardware evidence required.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "cinema.atmosphere",
+      "name": "Cinematic atmosphere",
+      "styles": [
+        "cinematic",
+        "documentary"
+      ],
+      "source_url": "https://docs.blender.org/manual/en/latest/render/eevee/index.html",
+      "status": "optional-upstream",
+      "cost": "high",
+      "roles": [],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Optional EEVEE original plate; prove GPU and import with rights.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    },
+    {
+      "id": "cinema.hero",
+      "name": "Complex hero shot",
+      "styles": [
+        "cinematic",
+        "documentary",
+        "tech"
+      ],
+      "source_url": "https://docs.blender.org/manual/en/latest/render/eevee/index.html",
+      "status": "optional-upstream",
+      "cost": "high",
+      "roles": [],
+      "aspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "intent": "Optional approved original or authorized AI-generated plate; record source and actual approval.",
+      "fallback": "camera.match_move",
+      "requires_actual_render_test": true
+    }
+  ]
+}

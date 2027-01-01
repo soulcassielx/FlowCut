@@ -1,0 +1,56 @@
+{
+  "initialize": [],
+  "research": [
+    "ytb-research-skills"
+  ],
+  "creative-direction": [
+    "taste",
+    "video-talkcraft",
+    "video-shotcraft",
+    "ytb-edit-kit"
+  ],
+  "production": [
+    "hyperframes",
+    "ytb-edit-kit",
+    "gsap"
+  ],
+  "advanced-motion": [
+    "remotion",
+    "motion-canvas",
+    "animejs",
+    "react-bits",
+    "magic-ui",
+    "roughjs",
+    "tsparticles",
+    "lottie-web",
+    "threejs",
+    "d3geo",
+    "blender"
+  ],
+  "interactive-ui": [
+    "shadcn",
+    "react-bits",
+    "gsap"
+  ],
+  "audio": [
+    "ytb-edit-kit"
+  ],
+  "optional-audio-analysis": [
+    "earshot"
+  ],
+  "review": [
+    "egm",
+    "hyperframes"
+  ],
+  "rules": [
+    "One primary timeline engine per job; use secondary animations as explicitly rendered or imported components.",
+    "Only use relevant upstream skills; read original README/SKILL and licensing.",
+    "Earshot is disabled in GPU-strict mode where it requires CPU processing.",
+    "Taste/shadcn are frontend design guidance, not video editing engines.",
+    "Resource selection routes to docs/RESOURCE_MANAGER.md and registry/resource-catalog.json. Use source code docs only as needed; soundcn is mixed-license and is not bulk cloned.",
+    "Only install required routes and approved optional recipes. Normal projects reuse one independent reviewer context for all checkpoints; quick 0/deep 2 when explicitly approved. Legacy gate unchanged."
+  ],
+  "project-grill": [
+    "grill-me"
+  ]
+}

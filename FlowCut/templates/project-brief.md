@@ -1,0 +1,14 @@
+# Project brief
+- Audience / platform / goal:
+- Voiceover file:
+- Script or transcript:
+- Footage supplied:
+- Desired length and aspect:
+- Project Grill Me selected style / reference (input/reference.md; confirm each job):
+- Specific instructions:
+- License/permission for provided footage/music/SFX:
+- Confirmed review mode (quick/standard/deep), high-cost permission:
+- User-locked decisions:
+- RESEARCH.md (NotebookLM brief and sentence-specific visual/source mapping, optional):
+- Footage/Drive availability (both optional):
+- Open asset acquisition preferences and exclusions:

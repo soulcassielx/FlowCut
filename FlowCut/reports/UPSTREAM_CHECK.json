@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-30T15:57:49.113640+00:00",
+  "entries": {
+    "hyperframes": {
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "state": "blocked",
+      "expected_docs": [
+        "README.md",
+        "skills/hyperframes/SKILL.md",
+        "docs/packages/cli.mdx"
+      ],
+      "install": "npx skills add heygen-com/hyperframes",
+      "error": "git exited 128: fatal: unable to access 'https://github.com/heygen-com/hyperframes/': SSL certificate problem: self-signed certificate in certificate chain\n"
+    }
+  }
+}

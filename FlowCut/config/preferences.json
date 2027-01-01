@@ -1,0 +1,23 @@
+{
+  "status": "pending_grill_me",
+  "languages": [
+    "Tamil",
+    "English"
+  ],
+  "aspect_ratios": [
+    "16:9",
+    "9:16"
+  ],
+  "preferred_styles": [],
+  "avoid": [
+    "unmotivated transitions",
+    "irrelevant stock",
+    "AI-slop layouts",
+    "repeated zooms",
+    "unlicensed media"
+  ],
+  "fonts": [],
+  "sound_design": "narration-first",
+  "default_review_mode": "standard",
+  "notes": "Optional global creative defaults only; each new project confirms its own Project Grill Me. Never silently assume preferences."
+}

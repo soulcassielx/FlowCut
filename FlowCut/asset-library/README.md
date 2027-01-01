@@ -1,0 +1,1 @@
+Permanent asset home. Set config/google-drive.json. Authorized local reusable source files can live in local/; rclone cache defaults to drive-cache/. Local embedding-cache/ stores per-model, per-content vectors. It is not shipped prepopulated. Do not share private media or credentials.

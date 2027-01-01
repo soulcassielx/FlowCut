@@ -1,0 +1,34 @@
+{
+  "source_id": "sfx-cc0-impact",
+  "version": "3d83d987d658601d8a1269eb691622bdcd427335",
+  "items": [
+    {
+      "id": "r-e3d4a8886b854b694b9155ac09a10074",
+      "source_id": "sfx-cc0-impact",
+      "name": "sfx-cc0-impact",
+      "kind": "sfx",
+      "path": "files/sfx-cc0-impact.ogg",
+      "sha256": "122c88861ce3ee60f701a4cf8d526d86f7bb55010e618089d0d7ebbc7c3abdfd",
+      "size": 5606,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/peoplearehappy/sounds/841274/",
+      "creator": "peoplearehappy",
+      "tags": [
+        "cc0",
+        "cinematic",
+        "hit",
+        "impact",
+        "one",
+        "sfx",
+        "shot",
+        "soft"
+      ],
+      "license_file": "LICENSE.txt",
+      "member": null,
+      "status": "candidate",
+      "license_sha256": "ae87c1e2bcbf2e6fc33a98caf6e47bcb17740ca2f529600d3f260f822afe76f9"
+    }
+  ],
+  "time": "2026-12-30T21:14:02.923409+00:00"
+}

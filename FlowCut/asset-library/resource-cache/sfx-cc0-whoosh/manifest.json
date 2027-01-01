@@ -1,0 +1,35 @@
+{
+  "source_id": "sfx-cc0-whoosh",
+  "version": "3d83d987d658601d8a1269eb691622bdcd427335",
+  "items": [
+    {
+      "id": "r-1c5181790a727b861aa0b6d9cfb94868",
+      "source_id": "sfx-cc0-whoosh",
+      "name": "sfx-cc0-whoosh",
+      "kind": "sfx",
+      "path": "files/sfx-cc0-whoosh.ogg",
+      "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+      "size": 10571,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/qubodup/sounds/60013/",
+      "creator": "qubodup",
+      "tags": [
+        "cc0",
+        "one",
+        "sfx",
+        "shot",
+        "swipe",
+        "swish",
+        "transition",
+        "whoosh",
+        "wind"
+      ],
+      "license_file": "LICENSE.txt",
+      "member": null,
+      "status": "candidate",
+      "license_sha256": "df28a5a83e3ffdc58bcf337052a2a4041ebc57f397d169b087f9ff3aa2f6746b"
+    }
+  ],
+  "time": "2026-12-30T21:13:59.387452+00:00"
+}

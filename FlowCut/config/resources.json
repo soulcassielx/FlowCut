@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "cache_directory": "asset-library/resource-cache",
+  "max_download_bytes": 67108864,
+  "max_pack_expanded_bytes": 268435456,
+  "max_pack_members": 25000,
+  "max_lazy_fetches_per_run": 4,
+  "texture_resolution": "1k",
+  "timeout_seconds": 45,
+  "starter_ids": [
+    "flowcut-design-starter",
+    "icon-lucide-static",
+    "font-noto-sans-tamil",
+    "font-inter",
+    "kenney-interface-sounds",
+    "kenney-ui-audio",
+    "poly-denim_fabric",
+    "poly-brushed_concrete",
+    "poly-decrepit_wallpaper",
+    "poly-marble_01",
+    "sfx-cc0-whoosh",
+    "sfx-cc0-impact",
+    "sfx-cc0-pop",
+    "sfx-cc0-tick"
+  ],
+  "poly_haven_credit": "Powered by Poly Haven (https://polyhaven.com)"
+}

@@ -1,0 +1,5 @@
+{
+  "passed": false,
+  "status": "BLOCKED HERE",
+  "detail": "Playwright attempted /usr/bin/chromium; wrapper exists but underlying /usr/lib/chromium/chromium executable is absent (exit 127). No browser visual or GPU production proof. No installation performed in this build environment."
+}

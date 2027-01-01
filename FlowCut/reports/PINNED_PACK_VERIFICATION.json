@@ -1,0 +1,272 @@
+[
+  {
+    "source_id": "icon-lucide-static",
+    "status": "verified",
+    "items": 2540,
+    "manifest_sha256": "c15a747426685424bd28b32481cbd5834291a81d5fa15db9f5daad58746e93b4"
+  },
+  {
+    "source_id": "icon-heroicons",
+    "status": "verified",
+    "items": 1288,
+    "manifest_sha256": "eeffe8baa4d061ccb10b5f5848c7556dcafc0125bee3c7644759afafe0563c68"
+  },
+  {
+    "source_id": "icon-tabler-icons",
+    "status": "verified",
+    "items": 12890,
+    "manifest_sha256": "963c125a3ae6dae58b45b029864890fd0b53ad64f009c5e7bc981b5de9e8a53d"
+  },
+  {
+    "source_id": "font-noto-sans-tamil",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "1eb92989e5256e22825aeecb6a524bf51dbb37cf09cdfa95450557fb28a3673a"
+  },
+  {
+    "source_id": "font-noto-serif-tamil",
+    "status": "verified",
+    "items": 72,
+    "manifest_sha256": "77c18ecf2fcbbac694e323742ea872fb0a2a02a0c0f596d7d9b19748c670ed28"
+  },
+  {
+    "source_id": "font-catamaran",
+    "status": "verified",
+    "items": 27,
+    "manifest_sha256": "4d4c3cc580e07712a02944d6e086d949d65f331cdbbf60b44c8a0ccfc1a64daa"
+  },
+  {
+    "source_id": "font-mukta-malar",
+    "status": "verified",
+    "items": 21,
+    "manifest_sha256": "feccbe1140d451189ca4192ed91f168068bb5c8304cdccea3c6e9fa8ab21bf4a"
+  },
+  {
+    "source_id": "font-hind-madurai",
+    "status": "verified",
+    "items": 15,
+    "manifest_sha256": "b4499cc085ff30536ea029b5d689ede68f2e4962f7447893b964e6303d5e8214"
+  },
+  {
+    "source_id": "font-inter",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "10618f93b5e4958e5a05e5fd433fcb7fb23f59fd01ef1b285424c57f3cdc1558"
+  },
+  {
+    "source_id": "font-space-grotesk",
+    "status": "verified",
+    "items": 10,
+    "manifest_sha256": "82838e817c1263fc155a7a457e14c94ef8a69ea91641725fb0108f9d62d4acba"
+  },
+  {
+    "source_id": "font-dm-sans",
+    "status": "verified",
+    "items": 40,
+    "manifest_sha256": "c9d0a5123111df788982d632e2ed0e1bcd3c7ce0ebe74afa6fb4838e026e7a38"
+  },
+  {
+    "source_id": "font-manrope",
+    "status": "verified",
+    "items": 14,
+    "manifest_sha256": "eccd58302a3652765e39e04a6dfd655f486df13565c812f75a3500fb6b451ade"
+  },
+  {
+    "source_id": "font-jetbrains-mono",
+    "status": "verified",
+    "items": 32,
+    "manifest_sha256": "1a43e5c1d8fe7eeb542f4251b07369bb93f14525a62434bc42ea5a405ab7c40e"
+  },
+  {
+    "source_id": "font-oswald",
+    "status": "verified",
+    "items": 12,
+    "manifest_sha256": "d5eea5bbe1d5091f08baba471d7c2d2a2ca05affdaa3961b1d0f2c3e38bd23d0"
+  },
+  {
+    "source_id": "font-bebas-neue",
+    "status": "verified",
+    "items": 2,
+    "manifest_sha256": "e27bbdade3ae1c142f1b1b5e08fc21e2f16f65e816c1550cd52a554b070ab02d"
+  },
+  {
+    "source_id": "font-anton",
+    "status": "verified",
+    "items": 2,
+    "manifest_sha256": "5f042525435c1884c12dde45c0b98c63e2e3b02438a93462259682fb065061b3"
+  },
+  {
+    "source_id": "font-archivo-black",
+    "status": "verified",
+    "items": 2,
+    "manifest_sha256": "6da654739e31c1239d4c208805eb4e16ad38b7006fe169caef27dd5f29f0488d"
+  },
+  {
+    "source_id": "font-playfair-display",
+    "status": "verified",
+    "items": 24,
+    "manifest_sha256": "9c3973ac337fc8b6394242878a1865584dbbe664b0cd0b34bad8668bec63ba76"
+  },
+  {
+    "source_id": "font-cinzel",
+    "status": "verified",
+    "items": 12,
+    "manifest_sha256": "f17da1db2c70f9e1a92818b58de3a8fc54144ff9f769bb0550c9278808faf98b"
+  },
+  {
+    "source_id": "font-cormorant-garamond",
+    "status": "verified",
+    "items": 20,
+    "manifest_sha256": "283f276502bf4c3f062af9d757fe0704fe2a7f8f5604b2513e4f0ec8ac68abfd"
+  },
+  {
+    "source_id": "font-noto-sans",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "2617538c72f9d52c9b70e937b4708824a09313a7f9ffb48dfb5cabe9078fa4cb"
+  },
+  {
+    "source_id": "font-noto-serif",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "f30c08ea1e3475cd3277d03d9cad5046496ef76f7afdc076357fe8693b4123ad"
+  },
+  {
+    "source_id": "font-montserrat",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "29cd2ea625c514e368b8aa3d3db390e68ae8f995e01df04ceee8b658398e8044"
+  },
+  {
+    "source_id": "font-poppins",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "32aec2907a80e12e46175dd5be83eb93d13e3beb90046c5b959d239da54a41df"
+  },
+  {
+    "source_id": "font-raleway",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "f46497b9f7f1ea4553715566b2b7ea910db435afd98615a3f393cf372af9cfbc"
+  },
+  {
+    "source_id": "font-barlow-condensed",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "b20f45d02535b08d9793131465675fe58c4fee48f7cf3b4a544fe716d6cc7476"
+  },
+  {
+    "source_id": "font-sora",
+    "status": "verified",
+    "items": 16,
+    "manifest_sha256": "418a55db625d46d5b59bb5ba42fc2978c39fb9829ce2556d1731fda013fe68f1"
+  },
+  {
+    "source_id": "font-outfit",
+    "status": "verified",
+    "items": 18,
+    "manifest_sha256": "0d9bc2db9532675c02251f5a30510f5517ec154fc03412825062003d24520448"
+  },
+  {
+    "source_id": "font-ibm-plex-mono",
+    "status": "verified",
+    "items": 28,
+    "manifest_sha256": "ebb5666a36c995f19325efa10a716e2156ef58ff57a33fbff54c95d81bcd1ff5"
+  },
+  {
+    "source_id": "font-fira-code",
+    "status": "verified",
+    "items": 10,
+    "manifest_sha256": "fe39bebe5a3e7a9d93f8240b93db4e95f6b70f9f9a07f82df05de07b2f3159e5"
+  },
+  {
+    "source_id": "font-roboto-mono",
+    "status": "verified",
+    "items": 28,
+    "manifest_sha256": "01ec6d4a9125a342ed22bd58d78e714bfcb77de55851dc58372df813a01968fd"
+  },
+  {
+    "source_id": "font-noto-sans-symbols",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "0d139e85d920403f4e29738f45da945bba273866870d434c0bd14c59cf1984d1"
+  },
+  {
+    "source_id": "font-urbanist",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "42074afcb49e33579538fbe98c1b7a50cbd288107e034e6568a909a5f574fcb4"
+  },
+  {
+    "source_id": "font-work-sans",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "d318b86eae589595d23ca68463134a249c8553145aa863abc2c14bdc0c90af6d"
+  },
+  {
+    "source_id": "font-lora",
+    "status": "verified",
+    "items": 24,
+    "manifest_sha256": "dee6a0d156e3c51f18bd3d4f4e7ce55b7328ef59b4756491f3d72cbca466608f"
+  },
+  {
+    "source_id": "font-public-sans",
+    "status": "verified",
+    "items": 36,
+    "manifest_sha256": "82e42ddfbf4f3ac9928480f11ceffc361fa1cf417f4d575c5cf7c5625e0b9f6a"
+  },
+  {
+    "source_id": "font-source-serif-4",
+    "status": "verified",
+    "items": 32,
+    "manifest_sha256": "5f3b9d038a48fecf088c82294f178d1580fb79440790f8c67c9e05b2d3b8d2f7"
+  },
+  {
+    "source_id": "font-rubik",
+    "status": "verified",
+    "items": 28,
+    "manifest_sha256": "b08b58212af412a1511614ede039c273790e1d4b86128e7b0b0bd998125ba2be"
+  },
+  {
+    "source_id": "font-rajdhani",
+    "status": "verified",
+    "items": 10,
+    "manifest_sha256": "724d69e2450750ea4e66d510843ded64cf368458f58f936be7e27840f0c7f4c8"
+  },
+  {
+    "source_id": "font-chakra-petch",
+    "status": "verified",
+    "items": 20,
+    "manifest_sha256": "ceacec6f1d8cfd7aa8c0f02b4feee3aed5a3608c4c5dbc0bf997faabde45a5b2"
+  },
+  {
+    "source_id": "font-bungee",
+    "status": "verified",
+    "items": 2,
+    "manifest_sha256": "feb2ea310eefe891c384106156aa38888c85eef55548a2cdf4d18e336b4134f3"
+  },
+  {
+    "source_id": "font-teko",
+    "status": "verified",
+    "items": 10,
+    "manifest_sha256": "db950f4fe191dfa5be1d2fcab5a6adf008ba219b25825a89e22ce32b79a46aa8"
+  },
+  {
+    "source_id": "font-merriweather",
+    "status": "verified",
+    "items": 28,
+    "manifest_sha256": "a932b2f701ae0473820045ec82abc5c3a22ac386483597de5e533f80b51a1391"
+  },
+  {
+    "source_id": "kenney-interface-sounds",
+    "status": "verified",
+    "items": 49,
+    "manifest_sha256": "675ab41208609d8871a6d229d88b2651d52ec7c9e8d1509b42176e2e2e2bccd4"
+  },
+  {
+    "source_id": "kenney-ui-audio",
+    "status": "verified",
+    "items": 45,
+    "manifest_sha256": "a75704ea7d452df1f951a24040a511a9850c1448800065293257523bf64a10bb"
+  }
+]

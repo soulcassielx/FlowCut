@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Original FlowCut test scene</title><script src="./vendor/gsap.min.js"></script><style>
+html,body{margin:0;background:#171b1a;color:#f4f0e5;font-family:Arial,sans-serif;}#root{width:1920px;height:1080px;position:relative;overflow:hidden}#paper{position:absolute;inset:150px 280px;background:#e4dfce;color:#20241e;padding:100px;box-sizing:border-box}h1{font-size:100px;line-height:1.1;margin:0 0 55px}p{font-size:42px;max-width:1000px}#accent{position:absolute;left:400px;bottom:220px;width:950px;height:80px}#title{position:absolute;top:150px;left:180px;font-size:85px}#subtitle{position:absolute;top:520px;left:180px;font-size:48px}</style></head><body>
+<div id="root" data-composition-id="flowcut-demo" data-start="0" data-duration="6" data-width="1920" data-height="1080">
+  <div id="paper" class="clip" data-start="0" data-duration="3" data-track-index="0"><h1>A story begins with evidence.</h1><p>Original editorial motion test.</p></div>
+  <svg id="accent" class="clip" data-start="0" data-duration="3" data-track-index="1" viewBox="0 0 600 60"><path id="mark" d="M8 22 Q236 50 592 20" fill="none" stroke="#82994c" stroke-width="12" stroke-linecap="round"/></svg>
+  <div id="title" class="clip" data-start="3" data-duration="3" data-track-index="0">One idea. Clearly told.</div><div id="subtitle" class="clip" data-start="3" data-duration="3" data-track-index="1">Motion supports the story.</div>
+</div>
+<script type="module">
+import {appendGsapRecipe} from './flowcut-motion/motion.mjs';
+if(!window.gsap)throw Error('Provide the pinned local GSAP distribution; do not fetch at render time.');
+const timeline=gsap.timeline({paused:true});
+appendGsapRecipe(timeline,'doc.archive_reveal',0,90,30,{paper:document.getElementById('paper'),highlight:document.getElementById('mark')});
+appendGsapRecipe(timeline,'type.editorial',90,180,30,{title:document.getElementById('title'),subhead:document.getElementById('subtitle')});
+window.__timelines=window.__timelines||{};window.__timelines['flowcut-demo']=timeline;
+</script></body></html>

@@ -1,0 +1,39 @@
+{
+  "source_id": "poly-denim_fabric",
+  "version": "1k",
+  "items": [
+    {
+      "id": "r-942a827c206a82b28741318457482376",
+      "source_id": "poly-denim_fabric",
+      "name": "denim_fabric-1k",
+      "kind": "texture",
+      "path": "files/denim_fabric-1k.jpg",
+      "sha256": "d6d0254e2c90768482b0be8cfdc16e18117acc92bad00d406fd4b9be24facdec",
+      "size": 886486,
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "source_url": "https://polyhaven.com/a/denim_fabric",
+      "creator": "Poly Haven",
+      "tags": [
+        "cloth",
+        "clothing",
+        "creased",
+        "denim",
+        "fabric",
+        "fashion",
+        "folds",
+        "jeans",
+        "pants",
+        "stitching",
+        "textile"
+      ],
+      "license_file": "LICENSE.txt",
+      "member": null,
+      "status": "candidate",
+      "license_sha256": "7e59ab422ec1371498617ca1344740800a05c27306f4ebcee84799f961a750ec",
+      "provider_md5": "3835b5e277dd99784bfe68d985da14ae",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg"
+    }
+  ],
+  "time": "2026-12-30T21:12:50.086387+00:00"
+}

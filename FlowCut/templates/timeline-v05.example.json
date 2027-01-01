@@ -1,0 +1,115 @@
+{
+  "schema": 2,
+  "engine": "hyperframes",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration_frames": 150,
+  "shots": [
+    {
+      "id": "intro",
+      "start_frame": 0,
+      "end_frame": 90,
+      "kind": "graphic",
+      "intent": "Explain relation between two objects",
+      "narration": "First sentence",
+      "recipe": "GSAP DrawSVG from official gsap-skills, then carry line endpoint",
+      "transition": "match the endpoint of the drawn line in next shot",
+      "elements": [
+        {
+          "id": "line",
+          "kind": "graphic",
+          "start_frame": 0,
+          "end_frame": 30,
+          "bounds": [
+            320,
+            420,
+            900,
+            140
+          ],
+          "layer": 1,
+          "engine": "gsap",
+          "animation": "stroke draw 0\u2013100%, retain endpoint",
+          "easing": "power2.inOut"
+        },
+        {
+          "id": "label",
+          "kind": "text",
+          "start_frame": 30,
+          "end_frame": 90,
+          "bounds": [
+            320,
+            220,
+            1240,
+            130
+          ],
+          "layer": 2,
+          "engine": "gsap",
+          "animation": "stagger word reveal, stable hold",
+          "easing": "power2.out"
+        }
+      ],
+      "motion": {
+        "recipe_id": "doc.timeline",
+        "entry": {
+          "anchor": "endpoint",
+          "x": 0.6,
+          "y": 0.5,
+          "scale": 1,
+          "direction": "right"
+        },
+        "exit": {
+          "anchor": "endpoint",
+          "x": 0.6,
+          "y": 0.5,
+          "scale": 1,
+          "direction": "right"
+        },
+        "bridge_to_next": {
+          "type": "match",
+          "reason": "Carry the line endpoint into the next explanatory scene"
+        }
+      }
+    },
+    {
+      "id": "follow",
+      "start_frame": 90,
+      "end_frame": 150,
+      "kind": "graphic",
+      "intent": "Resolve visual explanation",
+      "narration": "Second sentence",
+      "recipe": "HyperFrames registry; match position and directional camera move",
+      "transition": "clean cut after hold",
+      "elements": [],
+      "motion": {
+        "recipe_id": "camera.match_move",
+        "entry": {
+          "anchor": "endpoint",
+          "x": 0.6,
+          "y": 0.5,
+          "scale": 1,
+          "direction": "right"
+        },
+        "exit": {
+          "anchor": "endpoint",
+          "x": 0.6,
+          "y": 0.5,
+          "scale": 1,
+          "direction": "right"
+        },
+        "bridge_to_next": {
+          "type": "end",
+          "reason": "Finish the explanation with a readable hold"
+        }
+      }
+    }
+  ],
+  "audio": [
+    {
+      "role": "voiceover",
+      "start_frame": 0,
+      "end_frame": 150,
+      "gain_db": 0
+    }
+  ]
+}

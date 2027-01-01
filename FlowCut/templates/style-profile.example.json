@@ -1,0 +1,16 @@
+{
+  "id": "example-profile",
+  "status": "draft",
+  "description": "Describe the look in simple English.",
+  "references": [
+    {
+      "url": "https://example.com/reference",
+      "access": "not_inspected",
+      "observations": [],
+      "limitations": "Replace with honest limits."
+    }
+  ],
+  "techniques": [],
+  "avoid": [],
+  "preview_evidence": "pending"
+}

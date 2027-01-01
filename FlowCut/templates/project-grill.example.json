@@ -1,0 +1,19 @@
+{
+  "audience":"REPLACE with actual audience and platform",
+  "goal":"REPLACE with intended takeaway",
+  "look":"REPLACE with plain description",
+  "pacing":"REPLACE with confirmed pacing",
+  "typography":"REPLACE with font direction",
+  "palette":"REPLACE with approved color direction",
+  "captions":"REPLACE with language/placement, or none",
+  "motion":"REPLACE with desired movement and depth",
+  "sound":"REPLACE with speech-first effects/music permission or none",
+  "avoid":"REPLACE with dislikes or none",
+  "style_mode":"builtin",
+  "style_id":"documentary",
+  "aspect":"",
+  "review_mode":"standard",
+  "allow_high_cost":false,
+  "reference_observations":[],
+  "fallback_reason":""
+}

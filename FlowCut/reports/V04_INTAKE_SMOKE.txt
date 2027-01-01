@@ -1,0 +1,67 @@
+{
+  "path": "/workspace/scratch/27d42ac20ef9/work/FlowCut/projects/v04-smoke",
+  "audio_only_supported": true,
+  "research_present": true,
+  "reference_route": {
+    "reference_sha256": "13043bd2c609ac7ce4ea6429c6dd0216f4716f6f6aeeb6171d2ea157cc036f43",
+    "preferences_sha256": "883a5ad5c43ea8a8d7966a716e85b6aa396cff7da6ae3fe8c5de94299561a1e4",
+    "links": [
+      "https://youtu.be/476f-Ymd5cA"
+    ],
+    "route": "reference",
+    "message": "I will study the reference videos and choose an editing look."
+  },
+  "next": "Listen to the audio, choose the editing look, then follow docs/WORKFLOW.md."
+}
+[
+  {
+    "step": "intake",
+    "description": "I am checking your audio and research.",
+    "status": "pending"
+  },
+  {
+    "step": "transcript",
+    "description": "I am listening to your narration and finding where each sentence begins.",
+    "status": "pending"
+  },
+  {
+    "step": "catalog",
+    "description": "I am finding suitable pictures, clips, textures and sounds.",
+    "status": "pending"
+  },
+  {
+    "step": "matches",
+    "description": "I am choosing visuals that explain each part of your story.",
+    "status": "pending"
+  },
+  {
+    "step": "direction",
+    "description": "I am deciding how each scene should look and move.",
+    "status": "pending"
+  },
+  {
+    "step": "timeline",
+    "description": "I am checking that everything appears at the right moment.",
+    "status": "pending"
+  },
+  {
+    "step": "preview",
+    "description": "I am creating a first version of your video.",
+    "status": "pending"
+  },
+  {
+    "step": "review",
+    "description": "I am watching the first version and fixing anything that looks or sounds wrong.",
+    "status": "pending"
+  },
+  {
+    "step": "render",
+    "description": "I am creating the high-quality video.",
+    "status": "pending"
+  },
+  {
+    "step": "final_verify",
+    "description": "I am checking the finished video before sharing it.",
+    "status": "pending"
+  }
+]
