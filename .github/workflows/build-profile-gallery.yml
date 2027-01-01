@@ -1,0 +1,38 @@
+name: Build licensed profile gallery
+on:
+  push:
+    branches: [profile-gallery-refresh]
+    paths:
+      - '.github/workflows/build-profile-gallery.yml'
+      - 'tools/build_profile_gallery.py'
+      - 'media/gallery-sources.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-gallery-refresh
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: profile-gallery-refresh
+      - name: Prepare media tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install Pillow
+      - name: Download licensed clips and render silent excerpts
+        run: python tools/build_profile_gallery.py
+      - name: Commit gallery for visual review
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add media/gallery
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Generate attributed profile GIFs from licensed video excerpts"
+          git push origin HEAD:profile-gallery-refresh
